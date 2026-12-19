@@ -1,0 +1,58 @@
+[
+  {
+    "bookSourceComment": "13听书网纯HTTP直调API终极版：移除全局Referer并为空音频直链显式清空Referer消除喜马拉雅CDN 403(2004)防盗链 + 精准提取<meta name=\"_d\">与<meta name=\"_b\">直调POST /api/mapi/play秒出音频直链 + 官方/api/ajax/solist JSON搜索(Cloudflare Turnstile自动弹框过盾) + 14个拼音分类发现 + li a[href*='/play/']恢复第1集 + textNodes纯净标题",
+    "bookSourceGroup": "有声,已修复",
+    "bookSourceName": "13听书网(纯API秒播v4修复版)",
+    "bookSourceType": 1,
+    "bookSourceUrl": "https://m.ting13.cc",
+    "customOrder": 2846,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "玄幻修真::/yousheng/xuanhuan/lastupdate.html\n相声戏曲::/yousheng/xiangsheng/lastupdate.html\n综艺娱乐::/yousheng/yule/lastupdate.html\n长篇评书::/yousheng/pingshu/lastupdate.html\n都市言情::/yousheng/dushi/lastupdate.html\n百家讲坛::/yousheng/bjjt/lastupdate.html\n军事历史::/yousheng/junshi/lastupdate.html\n儿童故事::/yousheng/ertong/lastupdate.html\n网游竞技::/yousheng/jingji/lastupdate.html\n灵异惊悚::/yousheng/lingyi/lastupdate.html\n官场商战::/yousheng/guanchangshangzhan/lastupdate.html\n其他有声::/yousheng/qita/lastupdate.html\n人物传记::/yousheng/chuanji/lastupdate.html\n通俗文学::/yousheng/wenxue/lastupdate.html",
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\"}",
+    "lastUpdateTime": 1797662000000,
+    "loginUrl": "https://m.ting13.cc/",
+    "respondTime": 15000,
+    "ruleBookInfo": {
+      "author": "div.book-rand-a:contains(作者) a@text || div.book-rand-a:contains(播讲) a@text",
+      "coverUrl": "img.book-cover@src",
+      "intro": ".book-des@text",
+      "kind": "div.book-rand-a:contains(类型) a@text",
+      "name": "h1.book-title@text",
+      "tocUrl": ".book-des-title span.more a@href"
+    },
+    "ruleContent": {
+      "content": "@js:\nvar playPageUrl = String(baseUrl || '').split(',')[0].trim();\nif (playPageUrl.indexOf('http') !== 0) {\n  playPageUrl = 'https://m.ting13.cc' + (playPageUrl.indexOf('/') === 0 ? '' : '/') + playPageUrl;\n}\n\nvar html = String(result || '');\nif (!html || html.trim() === '{}' || html.indexOf('Just a moment') > -1 || html.indexOf('cf_chl_opt') > -1) {\n  html = String(java.ajax(playPageUrl) || '');\n}\nif (!html || html.trim() === '{}' || html.indexOf('Just a moment') > -1 || html.indexOf('cf_chl_opt') > -1) {\n  var res = java.startBrowserAwait(playPageUrl, '请过盾或等待页面加载出标题后点右上角✓');\n  if (res && res.body) {\n    html = String(res.body());\n  } else if (res) {\n    html = String(res);\n  }\n}\n\nvar audioUrl = '';\ntry {\n  var doc = org.jsoup.Jsoup.parse(html);\n  var el = doc.selectFirst('#jp_audio_0');\n  if (el) audioUrl = String(el.attr('src') || '').trim();\n} catch (e) {}\n\nif (!audioUrl) {\n  var mDirect = html.match(/https?:\\/\\/[^\"'\\s<>]+\\.(?:mp3|m4a)(?:\\?[^\"'\\s<>]*)?/i);\n  if (mDirect) audioUrl = mDirect[0];\n}\n\nif (!audioUrl) {\n  var sc = '';\n  var bVal = '';\n  try {\n    var doc2 = org.jsoup.Jsoup.parse(html);\n    var metaD = doc2.selectFirst('meta[name=_d]') || doc2.selectFirst('meta[name=d]');\n    var metaB = doc2.selectFirst('meta[name=_b]') || doc2.selectFirst('meta[name=b]');\n    if (metaD) sc = String(metaD.attr('content') || '').trim();\n    if (metaB) bVal = String(metaB.attr('content') || '').trim();\n  } catch (e) {}\n  if (!sc) {\n    var md = html.match(/<meta[^>]*name=[\"']_?d[\"'][^>]*content=[\"']([^\"']+)[\"']/i) || html.match(/<meta[^>]*content=[\"']([^\"']+)[\"'][^>]*name=[\"']_?d[\"']/i);\n    if (md) sc = md[1];\n  }\n  if (!bVal) {\n    var mb = html.match(/<meta[^>]*name=[\"']_?b[\"'][^>]*content=[\"']([^\"']+)[\"']/i) || html.match(/<meta[^>]*content=[\"']([^\"']+)[\"'][^>]*name=[\"']_?b[\"']/i);\n    if (mb) bVal = mb[1];\n  }\n\n  function decodeSp(str) {\n    var table = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';\n    var out = '';\n    for (var i = 0; i < str.length; i++) {\n      var ch = str.charAt(i);\n      var idx = table.indexOf(ch);\n      if (idx === -1) {\n        out += ch;\n      } else {\n        var mapped = table.charAt((idx + 3) % 62);\n        var r1 = parseInt(Math.random() * 62, 10);\n        var r2 = parseInt(Math.random() * 62, 10);\n        out += table.charAt(r1) + mapped + table.charAt(r2);\n      }\n    }\n    return out;\n  }\n\n  var mIds = playPageUrl.match(/\\/play\\/(\\d+)_(\\d+)_(\\d+)\\.html/i);\n  if (mIds && sc && bVal) {\n    var nid = mIds[1];\n    var sort = mIds[2];\n    var cid = mIds[3];\n    var sp = decodeSp(bVal);\n    var apiReq = 'https://m.ting13.cc/api/mapi/play,' + JSON.stringify({\n      method: 'POST',\n      body: 'nid=' + nid + '&cid=' + cid + '&sort=' + sort,\n      headers: {\n        'sc': sc,\n        'sp': sp,\n        'Referer': playPageUrl,\n        'Origin': 'https://m.ting13.cc',\n        'X-Requested-With': 'XMLHttpRequest',\n        'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'\n      }\n    });\n    var apiRes = String(java.ajax(apiReq) || '');\n    try {\n      var jsonObj = JSON.parse(apiRes);\n      if (jsonObj && jsonObj.url) {\n        audioUrl = String(jsonObj.url).trim();\n      }\n    } catch (e) {}\n  }\n}\n\nif (audioUrl.indexOf('//') === 0) {\n  audioUrl = 'https:' + audioUrl;\n} else if (audioUrl.indexOf('http://') === 0) {\n  audioUrl = audioUrl.replace(/^http:\\/\\//i, 'https://');\n}\nif (audioUrl) {\n  audioUrl = audioUrl + ',' + JSON.stringify({\n    headers: {\n      'User-Agent': 'Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36',\n      'Referer': 'https://ximalaya.com'\n    }\n  });\n}\naudioUrl;",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": "p:contains(演播)@text##演播[：:\\s]*",
+      "bookList": "ul.book-ol li.book-li",
+      "bookUrl": "h4.book-title a@href",
+      "coverUrl": "img.book-cover@data-original || img.book-cover@src",
+      "intro": "a.book-desc@text",
+      "kind": "span.score@text",
+      "name": "h4.book-title a@text"
+    },
+    "ruleSearch": {
+      "author": "$.boyin.name",
+      "bookList": "@js:\nvar raw = String(result || '');\nif (raw.indexOf('Just a moment') > -1 || raw.indexOf('cf_chl_opt') > -1 || raw.indexOf('challenges.cloudflare.com') > -1) {\n  var kw = String(java.get('searchKey') || '');\n  var enc = encodeURIComponent(kw).replace(/%/g, 'oOo');\n  var pageUrl = kw ? ('https://m.ting13.cc/search/' + enc + '/name.html') : 'https://m.ting13.cc/';\n  var tip = kw ? ('搜索【' + kw + '】：请点验证框过盾，刷新出结果后点右上角✓') : '请点验证框过盾，刷新出结果后点右上角✓';\n  java.startBrowserAwait(pageUrl, tip);\n  var apiUrl = String(java.get('searchApiUrl') || '');\n  if (apiUrl) {\n    raw = String(java.ajax(apiUrl) || '');\n  }\n}\nvar list = [];\ntry {\n  var obj = JSON.parse(raw);\n  if (obj && Array.isArray(obj.data)) {\n    list = obj.data.map(function(item) {\n      return JSON.stringify(item);\n    });\n  }\n} catch (e) {}\nlist;",
+      "bookUrl": "$.novel.url",
+      "coverUrl": "$.novel.cover",
+      "intro": "$.novel.intro",
+      "kind": "$.novel.isovername",
+      "lastChapter": "$.novel.lastname",
+      "name": "$.novel.name"
+    },
+    "ruleToc": {
+      "chapterList": "li a[href*='/play/']",
+      "chapterName": "textNodes",
+      "chapterUrl": "href",
+      "nextTocUrl": "ul.js_chapter_ul li.js_chapter_item a[href*='page=']@href"
+    },
+    "searchUrl": "@js:\nvar w = encodeURIComponent(encodeURI(key));\nvar u = 'https://m.ting13.cc/api/ajax/solist?word=' + w + '&type=name&page=' + page + '&order=1';\njava.put('searchKey', key);\njava.put('searchApiUrl', u);\nu + ',' + JSON.stringify({headers: {'X-Requested-With': 'XMLHttpRequest', 'Referer': 'https://m.ting13.cc/'}});",
+    "weight": 0
+  }
+]
