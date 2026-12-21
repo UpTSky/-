@@ -1,0 +1,52 @@
+[
+  {
+    "bookSourceComment": "全站自动算Cookie过JS盾 + GBK防乱码 + mpublic新版搜索 + playdata直出秒播",
+    "bookSourceGroup": "📻 有声, 评书",
+    "bookSourceName": "📻 中国评书网(全站过盾秒播版v4)",
+    "bookSourceType": 1,
+    "bookSourceUrl": "https://wap.zgpingshu.com",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "点播排行::https://wap.zgpingshu.com/top100/\n单田芳::https://wap.zgpingshu.com/pingshu/shantianfang/\n袁阔成::https://wap.zgpingshu.com/pingshu/yuankuocheng/\n田连元::https://wap.zgpingshu.com/pingshu/tianlianyuan/\n刘兰芳::https://wap.zgpingshu.com/pingshu/liulanfang/\n连丽如::https://wap.zgpingshu.com/pingshu/lianliru/\n张少佐::https://wap.zgpingshu.com/pingshu/zhangshaozuo/\n田战义::https://wap.zgpingshu.com/pingshu/tianzhanyi/\n粤语评书::https://wap.zgpingshu.com/pingshu/yueyu/\n百家讲坛::https://wap.zgpingshu.com/pingshu/bjjt/",
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\", \"Referer\": \"https://wap.zgpingshu.com/\"}",
+    "lastUpdateTime": 1734773000000,
+    "respondTime": 1000,
+    "ruleBookInfo": {
+      "init": "@js:\n\nfunction ensureShield() {\n  var ck = String(java.get('zgp_ck') || '');\n  if (!ck) {\n    java.connect('https://wap.zgpingshu.com/');\n    var raw = String(cookie.getCookie('https://wap.zgpingshu.com/') || java.getCookie('https://wap.zgpingshu.com/') || '');\n    var tm = raw.match(/token=([^;\\s]+)/), sm = raw.match(/secret=(\\d+)/);\n    if (tm && sm) {\n      var t = tm[1], r = parseInt(sm[1], 10) - 100;\n      ck = 't=' + t + '; r=' + r;\n      java.put('zgp_ck', ck);\n      cookie.setCookie('https://wap.zgpingshu.com', 't=' + t);\n      cookie.setCookie('https://wap.zgpingshu.com', 'r=' + r);\n    }\n  }\n  return ck;\n}\n\nvar ck = ensureShield();\nvar u = String(baseUrl || '').split(',')[0].trim();\nvar h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\nif (h.indexOf('eval(function(p,a,c,k,e,d)') > -1) {\n  java.put('zgp_ck', '');\n  ck = ensureShield();\n  h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\n}\nh;",
+      "author": "class.info@tag.p.0@text||class.book_info@tag.p.0@text##播讲：|作者：",
+      "coverUrl": "class.pic@tag.img@src||class.book_pic@tag.img@src",
+      "intro": "class.intro@text||class.book_intro@text",
+      "name": "tag.h1@text",
+      "tocUrl": ""
+    },
+    "ruleContent": {
+      "content": "@js:\n\nfunction ensureShield() {\n  var ck = String(java.get('zgp_ck') || '');\n  if (!ck) {\n    java.connect('https://wap.zgpingshu.com/');\n    var raw = String(cookie.getCookie('https://wap.zgpingshu.com/') || java.getCookie('https://wap.zgpingshu.com/') || '');\n    var tm = raw.match(/token=([^;\\s]+)/), sm = raw.match(/secret=(\\d+)/);\n    if (tm && sm) {\n      var t = tm[1], r = parseInt(sm[1], 10) - 100;\n      ck = 't=' + t + '; r=' + r;\n      java.put('zgp_ck', ck);\n      cookie.setCookie('https://wap.zgpingshu.com', 't=' + t);\n      cookie.setCookie('https://wap.zgpingshu.com', 'r=' + r);\n    }\n  }\n  return ck;\n}\n\nvar ck = ensureShield();\nvar u = String(baseUrl || '').split(',')[0].trim();\nif (u.indexOf('//') === 0) u = 'https:' + u;\nvar pd = u.replace('/play/', '/playdata/');\nvar opt = {charset: 'gbk', headers: {'User-Agent': 'Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36', 'Referer': u, 'Cookie': ck, 'X-Requested-With': 'XMLHttpRequest'}};\nvar body = String(java.ajax(pd + ',' + JSON.stringify(opt)) || '');\nif (body.indexOf('eval(function') > -1) {\n  java.put('zgp_ck', '');\n  opt.headers.Cookie = ensureShield();\n  body = String(java.ajax(pd + ',' + JSON.stringify(opt)) || '');\n}\nvar audio = '';\ntry {\n  var j = JSON.parse(body);\n  if (j && j.urlpath) audio = String(j.urlpath).trim();\n} catch(e) {}\nif (audio.indexOf('//') === 0) audio = 'https:' + audio;\nif (audio) {\n  audio = audio + ',' + JSON.stringify({headers: {'User-Agent': 'Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36', 'Referer': 'https://wap.zgpingshu.com/'}});\n}\naudio;"
+    },
+    "ruleExplore": {
+      "bookList": "@js:\n\nfunction ensureShield() {\n  var ck = String(java.get('zgp_ck') || '');\n  if (!ck) {\n    java.connect('https://wap.zgpingshu.com/');\n    var raw = String(cookie.getCookie('https://wap.zgpingshu.com/') || java.getCookie('https://wap.zgpingshu.com/') || '');\n    var tm = raw.match(/token=([^;\\s]+)/), sm = raw.match(/secret=(\\d+)/);\n    if (tm && sm) {\n      var t = tm[1], r = parseInt(sm[1], 10) - 100;\n      ck = 't=' + t + '; r=' + r;\n      java.put('zgp_ck', ck);\n      cookie.setCookie('https://wap.zgpingshu.com', 't=' + t);\n      cookie.setCookie('https://wap.zgpingshu.com', 'r=' + r);\n    }\n  }\n  return ck;\n}\n\nvar ck = ensureShield();\nvar u = String(baseUrl || '').split(',')[0].trim();\nvar h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\nif (h.indexOf('eval(function(p,a,c,k,e,d)') > -1) {\n  java.put('zgp_ck', '');\n  ck = ensureShield();\n  h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\n}\njava.setContent(h);\njava.getElements('#alllist a.weui_media_box,.book_list li,ul.list li');",
+      "author": "tag.p.1@text##播讲：|演播：",
+      "bookUrl": "@href||tag.a@href",
+      "coverUrl": "img@src",
+      "intro": "tag.p.2@text",
+      "name": ".product-show-title@text||tag.a@text"
+    },
+    "ruleSearch": {
+      "author": "tag.p.1@text##播讲：|演播：",
+      "bookList": "#alllist a.weui_media_box",
+      "bookUrl": "@href",
+      "checkKeyWord": "单田芳",
+      "coverUrl": "img.weui_media_appmsg_thumb@src",
+      "intro": "tag.p.2@text",
+      "name": "span.product-show-title@text"
+    },
+    "searchUrl": "@js:\n\nfunction ensureShield() {\n  var ck = String(java.get('zgp_ck') || '');\n  if (!ck) {\n    java.connect('https://wap.zgpingshu.com/');\n    var raw = String(cookie.getCookie('https://wap.zgpingshu.com/') || java.getCookie('https://wap.zgpingshu.com/') || '');\n    var tm = raw.match(/token=([^;\\s]+)/), sm = raw.match(/secret=(\\d+)/);\n    if (tm && sm) {\n      var t = tm[1], r = parseInt(sm[1], 10) - 100;\n      ck = 't=' + t + '; r=' + r;\n      java.put('zgp_ck', ck);\n      cookie.setCookie('https://wap.zgpingshu.com', 't=' + t);\n      cookie.setCookie('https://wap.zgpingshu.com', 'r=' + r);\n    }\n  }\n  return ck;\n}\n\nvar ck = ensureShield();\nvar opt = {\n  \"charset\": \"gbk\",\n  \"method\": \"POST\",\n  \"headers\": {\"Cookie\": ck, \"Referer\": \"https://wap.zgpingshu.com/search/\"},\n  \"body\": \"keyboard=\" + key + \"&show=title,writer,newstext,befrom&Submit22=%CB%D1%CB%F7\"\n};\n'https://mpublic.zgpingshu.com/search/index.php,' + JSON.stringify(opt);",
+    "ruleToc": {
+      "chapterList": "@js:\n\nfunction ensureShield() {\n  var ck = String(java.get('zgp_ck') || '');\n  if (!ck) {\n    java.connect('https://wap.zgpingshu.com/');\n    var raw = String(cookie.getCookie('https://wap.zgpingshu.com/') || java.getCookie('https://wap.zgpingshu.com/') || '');\n    var tm = raw.match(/token=([^;\\s]+)/), sm = raw.match(/secret=(\\d+)/);\n    if (tm && sm) {\n      var t = tm[1], r = parseInt(sm[1], 10) - 100;\n      ck = 't=' + t + '; r=' + r;\n      java.put('zgp_ck', ck);\n      cookie.setCookie('https://wap.zgpingshu.com', 't=' + t);\n      cookie.setCookie('https://wap.zgpingshu.com', 'r=' + r);\n    }\n  }\n  return ck;\n}\n\nvar ck = ensureShield();\nvar u = String(baseUrl || '').split(',')[0].trim();\nvar h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\nif (h.indexOf('eval(function(p,a,c,k,e,d)') > -1) {\n  java.put('zgp_ck', '');\n  ck = ensureShield();\n  h = String(java.ajax(u + ',' + JSON.stringify({charset: 'gbk', headers: {'Cookie': ck, 'Referer': 'https://wap.zgpingshu.com/'}})) || '');\n}\njava.setContent(h);\njava.getElements('a[href*=/play/]');",
+      "chapterName": "@text",
+      "chapterUrl": "@href"
+    },
+    "weight": 0
+  }
+]
