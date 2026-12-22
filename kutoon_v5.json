@@ -1,0 +1,53 @@
+[
+  {
+    "bookSourceName": "Kutoon咕咚漫画(终极出图版)",
+    "bookSourceGroup": "漫画,日漫韩漫,实测可用",
+    "bookSourceType": 2,
+    "bookSourceUrl": "https://www.kutoon.com",
+    "bookUrlPattern": "https://www.kutoon.com/comic/[a-zA-Z0-9_-]+",
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\", \"Referer\": \"https://www.kutoon.com/\"}",
+    "searchUrl": "https://www.kutoon.com/search?q={{key}}&page={{page}}",
+    "exploreUrl": "男生漫画::/category/boys?page={{page}}\n玄幻奇幻::/category/boys/fantasy?page={{page}}\n后宫养成::/category/boys/harem?page={{page}}\n异世界转生::/category/boys/isekai?page={{page}}\n女生漫画::/category/girls?page={{page}}\n纯爱耽美::/category/girls/bl?page={{page}}\n古风穿越::/category/girls/gufeng?page={{page}}\n浪漫言情::/category/girls/romance?page={{page}}\n校园青春::/category/girls/school?page={{page}}\n少女恋爱::/category/girls/tl?page={{page}}\n百合精品::/category/girls/yuri?page={{page}}\n韩国漫画::/category/korea?page={{page}}",
+    "ruleSearch": {
+      "bookList": "a.res",
+      "name": "h3@text",
+      "author": ".by@text##作者\\s*|·.*",
+      "kind": ".by@text##^.*?·\\s*|\\s*/\\s*##,",
+      "intro": ".tx p@text",
+      "lastChapter": ".ft span:nth-of-type(2)@text",
+      "coverUrl": "img@data-src || img@src",
+      "bookUrl": "@href"
+    },
+    "ruleExplore": {
+      "bookList": "a.res || .comic-item a",
+      "name": "h3@text || .title@text",
+      "author": ".by@text##作者\\s*|·.*",
+      "kind": ".by@text##^.*?·\\s*|\\s*/\\s*##,",
+      "intro": ".tx p@text",
+      "lastChapter": ".ft span:nth-of-type(2)@text",
+      "coverUrl": "img@data-src || img@src",
+      "bookUrl": "@href"
+    },
+    "ruleBookInfo": {
+      "name": "h1@text || meta[property=\"og:title\"]@content",
+      "author": "meta[property=\"og:novel:author\"]@content || .author@text",
+      "kind": "meta[property=\"og:novel:category\"]@content || .tags a@text",
+      "intro": "meta[property=\"og:description\"]@content || .desc@text || .intro@text",
+      "coverUrl": "meta[property=\"og:image\"]@content || .cover img@data-src || .cover img@src",
+      "lastChapter": "meta[property=\"og:novel:latest_chapter_name\"]@content"
+    },
+    "ruleToc": {
+      "chapterList": "<js>\nlet els = java.getElements(\"a[href^=/comic/]\");\nlet list = [];\nlet seen = {};\nfor (let i = 0; i < els.size(); i++) {\n    let el = els.get(i);\n    let href = String(el.attr(\"href\"));\n    let parts = href.split(\"/\");\n    if (parts.length >= 4 && /^\\d+$/.test(parts[3]) && !seen[href]) {\n        seen[href] = true;\n        list.push(el);\n    }\n}\nlist;\n</js>",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "ruleContent": {
+      "content": "<js>\nlet imgs = java.getElements(\"img\");\nlet out = [];\nfor (let i = 0; i < imgs.size(); i++) {\n    let u = String(imgs.get(i).attr(\"data-src\") || imgs.get(i).attr(\"data-original\") || imgs.get(i).attr(\"src\") || \"\");\n    if (u.indexOf(\"/image/comic/\") !== -1) {\n        if (u.indexOf(\"//\") === 0) u = \"https:\" + u;\n        out.push(\"<img src=\\\"\" + u + \"\\\">\");\n    }\n}\nout.join(String.fromCharCode(10));\n</js>",
+      "imageStyle": "FULL"
+    },
+    "bookSourceComment": "[2026实测修复] 完整适配 Kutoon 咕咚漫画（搜索/发现/目录/高清看图，关闭VPN直连速度极快）"
+  }
+]
