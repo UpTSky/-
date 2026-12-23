@@ -1,7 +1,7 @@
 [
   {
-    "bookSourceComment": "// Error: 搜索失效\n\n[自动检测] 含JS加密规则，交由App解析 | // Error: Unable to resolve host \"api.agefans.la\": No address associated with hostname\n$.video.[*]",
-    "bookSourceGroup": "网页能打开（VPN）,搜索失效",
+    "bookSourceComment": "// Error: 搜索目录失效\n\n[自动检测] 含JS加密规则，交由App解析 | // Error: Unable to resolve host \"api.agefans.la\": No address associated with hostname\n$.video.[*]",
+    "bookSourceGroup": "网页能打开（VPN）,搜索目录失效",
     "bookSourceName": "AGE动漫(agedm.io最新域)",
     "bookSourceType": 2,
     "bookSourceUrl": "https://www.agedm.io",
@@ -12,7 +12,7 @@
     "exploreUrl": "",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798027847617,
-    "respondTime": 182951,
+    "respondTime": 185206,
     "ruleBookInfo": {
       "author": ".video_detail_info li:contains(作者)@text##作者：",
       "coverUrl": ".video_detail_cover img@data-original||.video_detail_cover img@src",
@@ -25,13 +25,13 @@
     },
     "ruleExplore": {},
     "ruleSearch": {
-      "bookList": ".card_box||.video_item",
-      "bookUrl": "a.0@href",
+      "bookList": ".cata_video_item",
+      "bookUrl": ".video_cover_wrapper a@href",
       "checkKeyWord": "海贼",
       "coverUrl": "img@data-original||img@src",
       "intro": ".video_item--desc@text",
       "kind": ".video_item--info@text",
-      "name": "h5 a@text||.video_item-title a@text"
+      "name": ".video_cover_wrapper a@title"
     },
     "ruleToc": {
       "chapterList": ".video_detail_episode li a",
@@ -46,7 +46,7 @@
     "bookSourceGroup": "网页能打开（VPN）,搜索失效",
     "bookSourceName": "歡享小說[需WebView过盾]",
     "bookSourceType": 0,
-    "bookSourceUrl": "https://18read.net",
+    "bookSourceUrl": "https://18read.net,{\"webView\":true}",
     "bookUrlPattern": "https://18read.net/book/\\d+",
     "customOrder": 1713,
     "enabled": true,
@@ -58,7 +58,7 @@
     "lastUpdateTime": 1798028135125,
     "loginUi": "[\n  {\n    \"name\": \"清除缓存\",\n    \"type\": \"button\",\n    \"action\": \"clear()\"\n  }\n]",
     "loginUrl": "function clear() {\n\tcache.delete(\"croxy host\");\n\tcache.delete(\"croxy time\");\n\tcache.delete(\"croxy ck\");\n\tcache.delete(\"cxylock\");\n\tjava.toast(\"缓存已清空\")\n}",
-    "respondTime": 187832,
+    "respondTime": 185504,
     "ruleBookInfo": {
       "author": ".shortinfo@a@text",
       "init": "",
@@ -103,7 +103,7 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Read error: ssl=0xb400007317302c48: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb400007316f864c8:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)\n\n[自动检测] 含JS加密规则，交由App解析 | ",
+    "bookSourceComment": "// Error: Read error: ssl=0xb4000070b857de88: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb4000070f5d3e2c8:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)\n\n[自动检测] 含JS加密规则，交由App解析 |",
     "bookSourceGroup": "网页能打开（VPN）,网站失效",
     "bookSourceName": "🔞 哔咔庇护所(番番狗)",
     "bookSourceType": 2,
@@ -122,7 +122,7 @@
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 184637,
+    "respondTime": 183770,
     "ruleBookInfo": {
       "author": "",
       "canReName": "",
@@ -179,7 +179,7 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: 发现失效, 搜索失效\n\n[自动检测] 站点可连通(待App实测) | ",
+    "bookSourceComment": "// Error: 发现失效, 搜索失效\n\n[自动检测] 站点可连通(待App实测) |",
     "bookSourceGroup": "发现失效,网页能打开（VPN）,搜索失效",
     "bookSourceName": "🎬 打驴动漫(原若晨文学)",
     "bookSourceType": 2,
@@ -198,7 +198,7 @@
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 187453,
+    "respondTime": 183768,
     "ruleBookInfo": {
       "author": ".myui-content__detail p:contains(主演)@text##主演：",
       "coverUrl": ".myui-content__thumb img@data-original||.myui-content__thumb img@src",
@@ -217,13 +217,13 @@
       "name": "h4.title a@text"
     },
     "ruleSearch": {
-      "bookList": "ul.myui-vodlist__media li||ul.myui-vodlist li",
-      "bookUrl": "a.myui-vodlist__thumb@href",
+      "bookList": "li:has(a[href^=/fubu/])",
+      "bookUrl": "a@href",
       "checkKeyWord": "海贼王",
       "coverUrl": "a.myui-vodlist__thumb@data-original",
       "intro": "p.hidden-xs@text",
       "kind": "span.pic-text@text",
-      "name": "h4.title a@text"
+      "name": ".hot_name@text||a@text"
     },
     "ruleToc": {
       "chapterList": "ul.myui-content__list li a",
@@ -235,11 +235,11 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: 发现失效, 搜索失效\n\n[自动检测] 含JS规则，交由App解析 | by二月无雪\n交流群：756138903",
-    "bookSourceGroup": "发现失效,网页能打开（VPN）,搜索失效",
+    "bookSourceComment": "// Error: 发现失效, 搜索目录失效\n\n[自动检测] 含JS规则，交由App解析 | by二月无雪\n交流群：756138903",
+    "bookSourceGroup": "发现失效,网页能打开（VPN）,搜索目录失效",
     "bookSourceName": "🔊🔞有声骚麦",
     "bookSourceType": 1,
-    "bookSourceUrl": "https://www.yssm5.xyz",
+    "bookSourceUrl": "https://www.yssm19.sbs",
     "customOrder": 2914,
     "enabled": true,
     "enabledCookieJar": true,
@@ -247,7 +247,7 @@
     "exploreUrl": "<js>\nvar result=[];\nvar tab=(typeof infoMap!=='undefined'&&infoMap['分类'])||\"分类\";\nvar cats=[['经典禁曲','/cate_detail.php?cate=%E7%BB%8F%E5%85%B8%E7%A6%81%E6%9B%B2'],['单部有声','/cate_detail.php?cate=%E5%8D%95%E9%83%A8%E6%9C%89%E5%A3%B0'],['性爱偷录','/cate_detail.php?cate=%E6%80%A7%E7%88%B1%E5%81%B7%E5%BD%95'],['音乐改编','/cate_detail.php?cate=%E9%9F%B3%E4%B9%90%E6%94%B9%E7%BC%96'],['有声连载','/cate_detail.php?cate=%E6%9C%89%E5%A3%B0%E8%BF%9E%E8%BD%BD'],['淫词骚麦','/cate_detail.php?cate=%E6%B7%AB%E8%AF%8D%E9%AA%9A%E9%BA%A6']];\nvar hosts=[['小苮儿','/author_detail.php?name=%E5%B0%8F%E8%8B%AE%E5%84%BF&page={{page}}'],['录音','/author_detail.php?name=%E5%BD%95%E9%9F%B3&page={{page}}'],['曼曼','/author_detail.php?name=%E6%9B%BC%E6%9B%BC&page={{page}}'],['未知','/author_detail.php?name=%E6%9C%AA%E7%9F%A5&page={{page}}'],['楪祈','/author_detail.php?name=%E6%A5%AA%E7%A5%88&page={{page}}'],['小烟','/author_detail.php?name=%E5%B0%8F%E7%83%9F&page={{page}}'],['清子','/author_detail.php?name=%E6%B8%85%E5%AD%90&page={{page}}'],['小迷妹','/author_detail.php?name=%E5%B0%8F%E8%BF%B7%E5%A6%B9&page={{page}}'],['兽兽','/author_detail.php?name=%E5%85%BD%E5%85%BD&page={{page}}'],['蜜桃小妹','/author_detail.php?name=%E8%9C%9C%E6%A1%83%E5%B0%8F%E5%A6%B9&page={{page}}'],['达琳宝宝','/author_detail.php?name=%E8%BE%BE%E7%90%B3%E5%AE%9D%E5%AE%9D&page={{page}}'],['波多野结衣','/author_detail.php?name=%E6%B3%A2%E5%A4%9A%E9%87%8E%E7%BB%93%E8%A1%A3&page={{page}}'],['小窈','/author_detail.php?name=%E5%B0%8F%E7%AA%88&page={{page}}'],['小晶晶','/author_detail.php?name=%E5%B0%8F%E6%99%B6%E6%99%B6&page={{page}}'],['步非烟','/author_detail.php?name=%E6%AD%A5%E9%9D%9E%E7%83%9F&page={{page}}'],['球姐','/author_detail.php?name=%E7%90%83%E5%A7%90&page={{page}}'],['小咪','/author_detail.php?name=%E5%B0%8F%E5%92%AA&page={{page}}'],['喵宝','/author_detail.php?name=%E5%96%B5%E5%AE%9D&page={{page}}'],['禁曲','/author_detail.php?name=%E7%A6%81%E6%9B%B2&page={{page}}'],['点心','/author_detail.php?name=%E7%82%B9%E5%BF%83&page={{page}}'],['戴逸','/author_detail.php?name=%E6%88%B4%E9%80%B8&page={{page}}'],['周小沫','/author_detail.php?name=%E5%91%A8%E5%B0%8F%E6%B2%AB&page={{page}}'],['姽狐','/author_detail.php?name=%E5%A7%BD%E7%8B%90&page={{page}}'],['南晚姐姐','/author_detail.php?name=%E5%8D%97%E6%99%9A%E5%A7%90%E5%A7%90&page={{page}}'],['小馨','/author_detail.php?name=%E5%B0%8F%E9%A6%A8&page={{page}}'],['JOK','/author_detail.php?name=JOK&page={{page}}'],['小元','/author_detail.php?name=%E5%B0%8F%E5%85%83&page={{page}}'],['想睡觉','/author_detail.php?name=%E6%83%B3%E7%9D%A1%E8%A7%89&page={{page}}'],['多主播','/author_detail.php?name=%E5%A4%9A%E4%B8%BB%E6%92%AD&page={{page}}'],['芯嫒','/author_detail.php?name=%E8%8A%AF%E5%AB%92&page={{page}}'],['娆娆','/author_detail.php?name=%E5%A8%86%E5%A8%86&page={{page}}'],['小琳','/author_detail.php?name=%E5%B0%8F%E7%90%B3&page={{page}}'],['雅朵','/author_detail.php?name=%E9%9B%85%E6%9C%B5&page={{page}}'],['安安','/author_detail.php?name=%E5%AE%89%E5%AE%89&page={{page}}'],['芊芊','/author_detail.php?name=%E8%8A%8A%E8%8A%8A&page={{page}}'],['AD学姐','/author_detail.php?name=AD%E5%AD%A6%E5%A7%90&page={{page}}'],['浅月','/author_detail.php?name=%E6%B5%85%E6%9C%88&page={{page}}'],['晴儿','/author_detail.php?name=%E6%99%B4%E5%84%BF&page={{page}}'],['李二狗','/author_detail.php?name=%E6%9D%8E%E4%BA%8C%E7%8B%97&page={{page}}'],['不离','/author_detail.php?name=%E4%B8%8D%E7%A6%BB&page={{page}}'],['青青','/author_detail.php?name=%E9%9D%92%E9%9D%92&page={{page}}'],['沙拉','/author_detail.php?name=%E6%B2%99%E6%8B%89&page={{page}}'],['卿小妍','/author_detail.php?name=%E5%8D%BF%E5%B0%8F%E5%A6%8D&page={{page}}'],['珊珊','/author_detail.php?name=%E7%8F%8A%E7%8F%8A&page={{page}}'],['阿夜','/author_detail.php?name=%E9%98%BF%E5%A4%9C&page={{page}}'],['季姜','/author_detail.php?name=%E5%AD%A3%E5%A7%9C&page={{page}}'],['小晴','/author_detail.php?name=%E5%B0%8F%E6%99%B4&page={{page}}'],['小莫','/author_detail.php?name=%E5%B0%8F%E8%8E%AB&page={{page}}']];\nresult.push({title:\"分类\",type:\"select\",chars:[\"分类\",\"主播\"],default:tab,action:\"java.refreshExplore()\",style:{layout_flexGrow:1,layout_flexBasisPercent:1}});\nif(tab==\"分类\"){for(var i=0;i<cats.length;i++){result.push({title:cats[i][0],url:cats[i][1],style:{layout_flexGrow:1,layout_flexBasisPercent:0.3}})}}else{for(var i=0;i<hosts.length;i++){result.push({title:hosts[i][0],url:hosts[i][1],style:{layout_flexGrow:1,layout_flexBasisPercent:0.3}})}}\nJSON.stringify(result);\n</js>",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029204362,
-    "respondTime": 189210,
+    "respondTime": 189419,
     "ruleBookInfo": {
       "author": "a.book-author-link.1@text##.*主播：##",
       "kind": "a.book-author-link.0@text##.*分类：##",
@@ -259,18 +259,18 @@
     },
     "ruleExplore": {
       "author": ".book-meta@text##.*主播：##",
-      "bookList": "a.book-card",
+      "bookList": ".novel-grid a.au-book",
       "bookUrl": "@href",
       "lastChapter": ".book-update span.0@text",
-      "name": ".book-title@text"
+      "name": "@title"
     },
     "ruleSearch": {
       "author": ".book-meta@text##.*主播：##",
-      "bookList": "a.book-card",
+      "bookList": ".novel-grid a.au-book",
       "bookUrl": "@href",
       "checkKeyWord": "小苮儿",
       "lastChapter": ".book-update span.0@text",
-      "name": ".book-title@text"
+      "name": "@title"
     },
     "ruleToc": {
       "chapterList": ".audio-item",
@@ -281,8 +281,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Expected URL scheme 'http' or 'https' but was 'com.script.ScriptException'\n\n[自动检测] 含JS规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（VPN）,搜索失效,网站失效",
+    "bookSourceComment": "// Error: 发现失效, 搜索失效\n\n[自动检测] 含JS规则，交由App解析 |",
+    "bookSourceGroup": "发现失效,网页能打开（VPN）,搜索失效",
     "bookSourceName": "📚 努努书坊(含搜索)",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.kanunu8.com",
@@ -291,11 +291,11 @@
     "enabled": true,
     "enabledCookieJar": false,
     "enabledExplore": true,
-    "exploreUrl": "<js>importClass(org.jsoup.Jsoup);function get(www,css,mark){var u=\"https://kanunu8.com\"+www;var els=Jsoup.parse(java.ajax(u)).select(css).toArray();var res=[];for(var i=0;i<els.length;i++){res.push(mark+els[i].text()+\"::\"+els[i].attr(\"href\"));}return res.join(\"&&\");}result=get(\"author1.html\",\".tb a\",\"[中] \")+\"&&\"+get(\"author2.html\",\".tb a\",\"[外] \");</js>\n国内作家::/files/chinese/29-searchPage.html\n港台海外::/files/7.html\n外国文学::/files/world/8-searchPage.html\n青春校园::/files/youth/21-searchPage.html\n都市生活::/files/dushi/2-searchPage.html\n历史军事::/files/13.html\n古代文学::/files/old/searchPage.html\n短篇作品::/files/little/6-searchPage.html\n诺贝尔::/files/16.html\n韩流青春::/files/15.html\n影视文学::/files/14.html\n商战小说::/files/314.html\n吸血鬼::/files/318.html\n书评书讯::/shuping/4-searchPage.html\n网络原创::/files/yuanchuang/42-searchPage.html\n穿越言情::/files/yqxs/2.html\n玄幻奇幻::/files/xunhuan/12-searchPage.html\n科幻小说::/files/sf/11-searchPage.html\n恐怖灵异::/files/terrorist/20-searchPage.html\n仙侠修真::/files/11.html\n武侠小说::/wuxia/2.html\n侦探推理::/tuili/list-searchPage.html\n官场小说::/files/311.html\n传记纪实::/files/4.html\n鬼故事::/files/8.html\n盗墓小说::/files/5.html\n游戏竞技::/files/3.html\n职场专题::/files/2.html\n专题推荐::/zt/",
+    "exploreUrl": "国内作家::/files/chinese/29-searchPage.html\n港台海外::/files/7.html\n外国文学::/files/world/8-searchPage.html\n青春校园::/files/youth/21-searchPage.html\n都市生活::/files/dushi/2-searchPage.html\n历史军事::/files/13.html\n古代文学::/files/old/searchPage.html\n短篇作品::/files/little/6-searchPage.html\n诺贝尔::/files/16.html\n韩流青春::/files/15.html\n影视文学::/files/14.html\n商战小说::/files/314.html\n吸血鬼::/files/318.html\n书评书讯::/shuping/4-searchPage.html\n网络原创::/files/yuanchuang/42-searchPage.html\n穿越言情::/files/yqxs/2.html\n玄幻奇幻::/files/xunhuan/12-searchPage.html\n科幻小说::/files/sf/11-searchPage.html\n恐怖灵异::/files/terrorist/20-searchPage.html\n仙侠修真::/files/11.html\n武侠小说::/wuxia/2.html\n侦探推理::/tuili/list-searchPage.html\n官场小说::/files/311.html\n传记纪实::/files/4.html\n鬼故事::/files/8.html\n盗墓小说::/files/5.html\n游戏竞技::/files/3.html\n职场专题::/files/2.html\n专题推荐::/zt/",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029370847,
     "loginUrl": "",
-    "respondTime": 196248,
+    "respondTime": 189242,
     "ruleBookInfo": {
       "author": "class.l15@text||class.p10-24@tag.a@text||class.book@tag.h2@text||tag.table.8@tag.tr.1@tag.td@text##发布时间.+|来源：\\s作者：|作品集",
       "coverUrl": "tag.tr@tag.img@src",
@@ -324,7 +324,7 @@
       "chapterName": "@css:a@text",
       "chapterUrl": "@css:a@href"
     },
-    "searchUrl": "https://www.baidu.com/s?wd=site%3Awww.kanunu8.com%20{{key}}&pn={{(page-1)*10}}",
+    "searchUrl": "https://www.baidu.com/s?wd=site%3Awww.kanunu8.com%20{{key}}&pn={{(page-1)*10}},!{\"charset\":\"GBK\"}",
     "weight": 0
   },
   {
@@ -332,7 +332,7 @@
     "bookSourceGroup": "网页能打开（VPN）,网站失效",
     "bookSourceName": "🔥🚀Everia.Club⚠️看注释",
     "bookSourceType": 0,
-    "bookSourceUrl": "https://everia.club/",
+    "bookSourceUrl": "https://everia.club,{\"webView\":true}",
     "customOrder": 3614,
     "enabled": true,
     "enabledCookieJar": false,
@@ -341,7 +341,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029408258,
     "loginUrl": "",
-    "respondTime": 196215,
+    "respondTime": 196838,
     "ruleBookInfo": {
       "intro": "&lrm;\n📖{{@@.entry-header@h1@text}}\n&lrm;\n&lrm;\n🏷️标签&nbsp;\n———————————————\n{{@@.post-tags@a@text}}",
       "kind": ".post-tags@a@text",
@@ -389,7 +389,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\",\"Accept\":\"application/json, text/plain, */*\",\"Referer\":\"https://virtualtaboo.live\"}",
     "lastUpdateTime": 1798029430293,
     "loginUrl": "https://zh.virtualtaboo.live",
-    "respondTime": 182646,
+    "respondTime": 184914,
     "ruleBookInfo": {
       "coverUrl": "$.user.user.previewUrl",
       "intro": "&nbsp;&nbsp;\n👸🏻姓名:{{$.user.user.name}}\n性别:{{$.user.user.broadcastGender}}\n年龄:{{$.user.user.age}}岁\n出生日期:{{$.user.user.birthDate}}\n🆔::{{$.user.user.id}}\n在线状态:{{$.user.user.isOnline}}     false=离线       true=在线\n直播计划:{{$.cam.nearest.day}}{{$.cam.nearest.period}}\n收藏人数:{{$.user.user.favoritedCount}}人\n国家:{{$.user.user.country}}  地区:{{$.user.user.region}}  城市:{{$.user.user.city}}\n语言:{{$.user.user.languages}}\n主播评分:{{$.user.user.ratingPrivate}}\n评分数量:{{$.user.user.ratingPrivateUsers}}\n主播排名:{{$.user.currPosition}}\n主播积分:{{$.user.currPoints}}\n上次离线时间:{{$.user.user.offlineStatusUpdatedAt}}\n离线留言:{{$.user.user.offlineStatus}}\n直播介绍:{{$.cam.topic}}\n直播公告:{{$.user.user.offlineStatus}}\n个人描述:{{$.user.user.description}}\n社交媒体\nx:{{$.user.socialLinks.twitter}}\ninstagram:{{$.user.socialLinks.instagram}}\nsnapchat:{{$.user.socialLinks.snapchat}}\nxhamster:{{$.user.socialLinks.xhamster}}\nfancentro:{{$.user.socialLinks.fancentro}}\nxhamsterPornstar:{{$.user.socialLinks.xhamsterPornstar}}\nmyClub:{{$.user.socialLinks.myClub}}",
@@ -414,7 +414,7 @@
       "coverUrl": "@js:result.snapshotTimestamp && result.streamName ? 'https://img.doppiocdn.com/thumbs/' + result.snapshotTimestamp + '/' + result.streamName + '_webp' : result.snapshotUrl",
       "intro": "$.groupShowTopic",
       "kind": "@js: ( ({ 'public': '免费', 'groupShow': '收费' }[result.status] || result.status) + ' • ' + result.viewersCount + '人在看' )",
-      "name": "@js:\nif (\"{{$.isLive}}\"==\"true\"){result=\"{{$.username}}\"}else{result=\"\"}"
+      "name": "{{$.username}}"
     },
     "ruleToc": {
       "chapterList": "$..item",
@@ -425,8 +425,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: 搜索失效\n\n[自动检测] 含JS加密规则，交由App解析 | // Error: 搜索失效",
-    "bookSourceGroup": "网页能打开（VPN）,搜索失效",
+    "bookSourceComment": "// Error: 搜索目录失效\n\n[自动检测] 含JS加密规则，交由App解析 | // Error: 搜索失效",
+    "bookSourceGroup": "网页能打开（VPN）,搜索目录失效",
     "bookSourceName": "🎉 笔趣阁⑬",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.bqg8.la",
@@ -436,7 +436,7 @@
     "enabledExplore": true,
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029909727,
-    "respondTime": 192373,
+    "respondTime": 186888,
     "ruleBookInfo": {
       "author": "id.info@tag.p.0@tag.a@text",
       "coverUrl": "id.fmimg@img@src",
@@ -452,26 +452,26 @@
     },
     "ruleExplore": {},
     "ruleSearch": {
-      "author": "class.s4@text",
-      "bookList": "class.novelslistss@tag.li",
-      "bookUrl": "class.s2@tag.a@href",
+      "author": "span.s5@text",
+      "bookList": "ul.sort_list li",
+      "bookUrl": "span.s2 a@href",
       "checkKeyWord": "斗破",
       "coverUrl": "class.s2@tag.a@href<js>\nvar id = result.match(/(\\d+)\\/?$/)[1];\nvar iid = parseInt(id/1000);\n'https://bqg8.la/files/article/image/'+iid+'/'+id+'/'+id+'s.jpg';\n</js>",
       "kind": "class.s1@text&&\nclass.s7@text",
       "lastChapter": "class.s3@tag.a@text",
-      "name": "class.s2@tag.a@text"
+      "name": "span.s2 a@text"
     },
     "ruleToc": {
       "chapterList": "id.list@tag.dd",
       "chapterName": "tag.a@text",
       "chapterUrl": "tag.a@href"
     },
-    "searchUrl": "https://www.bqg8.la/search.html?s={{key}},{\"webView\":true}",
+    "searchUrl": "https://www.bqg8.la/search.html,{\"method\":\"POST\",\"body\":\"s={{key}}\"}",
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: timeout\n\n[自动检测] 含JS规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（VPN）,网站失效",
+    "bookSourceComment": "// Error: 发现失效, 搜索失效\n\n[自动检测] 含JS规则，交由App解析 |",
+    "bookSourceGroup": "发现失效,网页能打开（VPN）,搜索失效",
     "bookSourceName": "🌸御书文",
     "bookSourceType": 0,
     "bookSourceUrl": "https://m.yushuwen.com",
@@ -484,7 +484,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798030065395,
     "loginUrl": "",
-    "respondTime": 196429,
+    "respondTime": 185396,
     "ruleBookInfo": {
       "author": "//meta[@property=\"og:novel:author\"]/@content",
       "coverUrl": "//meta[@property=\"og:image\"]/@content",
