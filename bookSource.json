@@ -12,7 +12,7 @@
     "exploreUrl": "",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798027847617,
-    "respondTime": 185206,
+    "respondTime": 185392,
     "ruleBookInfo": {
       "author": ".video_detail_info li:contains(作者)@text##作者：",
       "coverUrl": ".video_detail_cover img@data-original||.video_detail_cover img@src",
@@ -56,9 +56,9 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "jsLib": "",
     "lastUpdateTime": 1798028135125,
-    "loginUi": "[\n  {\n    \"name\": \"清除缓存\",\n    \"type\": \"button\",\n    \"action\": \"clear()\"\n  }\n]",
+    "loginUi": "[\n  {\n    \"name\": \"清除缓存\",\n    \"type\": \"button\",\n    \"action\": \"clear()\"}\n]",
     "loginUrl": "function clear() {\n\tcache.delete(\"croxy host\");\n\tcache.delete(\"croxy time\");\n\tcache.delete(\"croxy ck\");\n\tcache.delete(\"cxylock\");\n\tjava.toast(\"缓存已清空\")\n}",
-    "respondTime": 185504,
+    "respondTime": 186145,
     "ruleBookInfo": {
       "author": ".shortinfo@a@text",
       "init": "",
@@ -70,7 +70,7 @@
       "wordCount": ""
     },
     "ruleContent": {
-      "content": ".novelcontent@html\n@js:\nvar cssText = java.ajax(\"https://18read.net/css/font.css?v=1\")\nvar glyphMap = {};\n\nString(cssText).replace(\n  /\\.icon-(\\d+):before\\s*\\{\\s*content\\s*:\\s*\"\\\\e([0-9a-fA-F]{3,4})\"\\s*;\\s*\\}/g,\n  function(_, id, hexDigits) {\n    var className = 'icon-' + id;\n    var char = String.fromCharCode(parseInt(hexDigits, 16));\n    glyphMap[className] = char;\n  }\n);\n\nrec = result.replace(\n  /<i\\s+class=[\"'](icon-\\d+)[\"']\\s*><\\/i>/g,\n  function(_, cls) {\n    return glyphMap[cls] || '';\n  }\n)\n\nfunction replace (content) {\n  let source = \"成阴唇淫洞根经交叫媒媚女肉乳物性穴血欲嘴虐童茎舔棍蜜兽液肉喉鸡巴奸尻慰熟殖潮感肛酥胸插验龟蒂射精颜缩爆菊幼恋伦轮缝密处肥操臀膜跨蹂躏洛鸦妓楼凤胴戳奶逼诱蒲荡骚偷露裸漏御嫩惑陰莖獸雞龜陽顏縮戀屍姦亂術輪遺縫處躪鴉鳳侶誘蕩騒禦屄屌脫扒光膚裙她撫美豐腴揉撩粉腿胯禁摸享受褲襠内具亢奮伸入貼緊股動情擠身壓羞澀嬌顫勃褻瀆衣硬癢體碰觸色痞器官渴望粗摩擦挺呻吟豊絲襪肌捏搓柔軟隱秘毛少溝汁愛透濕滑抽饑餓喘\"\n  let replacementChars = source.split(\"\")\n\n  return Array.from(content, char => {\n    let code = char.charCodeAt(0)\n    if (code >= 0x0900 && code <= 0x09C2) {\n      return replacementChars[code - 0x0900]\n    } else {\n      return char\n    }\n  }).join('')\n}\njava.t2s(replace(rec))",
+      "content": ".novelcontent@html\n@js:\nvar cssText = java.ajax(\"https://18read.net/css/font.css?v=1\")\nvar glyphMap = {};\n\nString(cssText).replace(\n  /\\.icon-(\\d+):before\\s*\\{\\s*content\\s*:\\s*\"\\\\e([0-9a-fA-F]{3,4})\"\\s*;\\s*\\}/g,\n  function(_, id, hexDigits) {\n    var className = 'icon-' + id;\n    var char = String.fromCharCode(parseInt(hexDigits, 16));\n    glyphMap[className] = char;\n  }\n);\n\nrec = result.replace(\n  /<i\\s+class=[\"'](icon-\\d+)[\"']\\s*><\\/i>/g,\n  function(_, cls) {\n    return glyphMap[cls] || '';\n  }\n)\n\nfunction replace (content) {\n  let source = \"成阴唇淫洞根经交叫媒媚女肉乳物性穴血欲嘴虐童茎舔棍蜜兽液肉喉鸡巴奸尻慰熟殖潮感肛酥胸插验龟蒂射精颜缩爆菊幼恋伦轮缝密处肥操臀膜跨蹂躏洛鸦妓楼凤胴戳奶逼诱蒲荡骚偷露裸漏御嫩惑陰莖獸雞龜陽顏縮戀屍姦亂術輪遺縫處躪鴉鳳侶誘蕩騒禦屄屌脫扒光膚裙她撫美豐腴揉撩粉腿胯禁摸享受褲襠内具亢奮伸入貼緊股動情擠身壓羞澀嬌顫勃褻瀆衣硬癢體碰觸色痞器官渴望粗摩擦挺呻吟豊絲襪肌捏搓柔軟隱秘毛少溝汁愛透濕滑抽饑餓喘\"let replacementChars = source.split(\"\")\n\n  return Array.from(content, char => {\n    let code = char.charCodeAt(0)\n    if (code >= 0x0900 && code <= 0x09C2) {\n      return replacementChars[code - 0x0900]\n    } else {\n      return char\n    }\n  }).join('')\n}\njava.t2s(replace(rec))",
       "nextContentUrl": ""
     },
     "ruleExplore": {
@@ -103,7 +103,7 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Read error: ssl=0xb4000070b857de88: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb4000070f5d3e2c8:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)\n\n[自动检测] 含JS加密规则，交由App解析 |",
+    "bookSourceComment": "// Error: Read error: ssl=0xb4000070b88ed188: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb400007388427b88:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)\n\n[自动检测] 含JS加密规则，交由App解析 |",
     "bookSourceGroup": "网页能打开（VPN）,网站失效",
     "bookSourceName": "🔞 哔咔庇护所(番番狗)",
     "bookSourceType": 2,
@@ -122,7 +122,7 @@
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 183770,
+    "respondTime": 183133,
     "ruleBookInfo": {
       "author": "",
       "canReName": "",
@@ -198,7 +198,7 @@
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 183768,
+    "respondTime": 184378,
     "ruleBookInfo": {
       "author": ".myui-content__detail p:contains(主演)@text##主演：",
       "coverUrl": ".myui-content__thumb img@data-original||.myui-content__thumb img@src",
@@ -247,7 +247,7 @@
     "exploreUrl": "<js>\nvar result=[];\nvar tab=(typeof infoMap!=='undefined'&&infoMap['分类'])||\"分类\";\nvar cats=[['经典禁曲','/cate_detail.php?cate=%E7%BB%8F%E5%85%B8%E7%A6%81%E6%9B%B2'],['单部有声','/cate_detail.php?cate=%E5%8D%95%E9%83%A8%E6%9C%89%E5%A3%B0'],['性爱偷录','/cate_detail.php?cate=%E6%80%A7%E7%88%B1%E5%81%B7%E5%BD%95'],['音乐改编','/cate_detail.php?cate=%E9%9F%B3%E4%B9%90%E6%94%B9%E7%BC%96'],['有声连载','/cate_detail.php?cate=%E6%9C%89%E5%A3%B0%E8%BF%9E%E8%BD%BD'],['淫词骚麦','/cate_detail.php?cate=%E6%B7%AB%E8%AF%8D%E9%AA%9A%E9%BA%A6']];\nvar hosts=[['小苮儿','/author_detail.php?name=%E5%B0%8F%E8%8B%AE%E5%84%BF&page={{page}}'],['录音','/author_detail.php?name=%E5%BD%95%E9%9F%B3&page={{page}}'],['曼曼','/author_detail.php?name=%E6%9B%BC%E6%9B%BC&page={{page}}'],['未知','/author_detail.php?name=%E6%9C%AA%E7%9F%A5&page={{page}}'],['楪祈','/author_detail.php?name=%E6%A5%AA%E7%A5%88&page={{page}}'],['小烟','/author_detail.php?name=%E5%B0%8F%E7%83%9F&page={{page}}'],['清子','/author_detail.php?name=%E6%B8%85%E5%AD%90&page={{page}}'],['小迷妹','/author_detail.php?name=%E5%B0%8F%E8%BF%B7%E5%A6%B9&page={{page}}'],['兽兽','/author_detail.php?name=%E5%85%BD%E5%85%BD&page={{page}}'],['蜜桃小妹','/author_detail.php?name=%E8%9C%9C%E6%A1%83%E5%B0%8F%E5%A6%B9&page={{page}}'],['达琳宝宝','/author_detail.php?name=%E8%BE%BE%E7%90%B3%E5%AE%9D%E5%AE%9D&page={{page}}'],['波多野结衣','/author_detail.php?name=%E6%B3%A2%E5%A4%9A%E9%87%8E%E7%BB%93%E8%A1%A3&page={{page}}'],['小窈','/author_detail.php?name=%E5%B0%8F%E7%AA%88&page={{page}}'],['小晶晶','/author_detail.php?name=%E5%B0%8F%E6%99%B6%E6%99%B6&page={{page}}'],['步非烟','/author_detail.php?name=%E6%AD%A5%E9%9D%9E%E7%83%9F&page={{page}}'],['球姐','/author_detail.php?name=%E7%90%83%E5%A7%90&page={{page}}'],['小咪','/author_detail.php?name=%E5%B0%8F%E5%92%AA&page={{page}}'],['喵宝','/author_detail.php?name=%E5%96%B5%E5%AE%9D&page={{page}}'],['禁曲','/author_detail.php?name=%E7%A6%81%E6%9B%B2&page={{page}}'],['点心','/author_detail.php?name=%E7%82%B9%E5%BF%83&page={{page}}'],['戴逸','/author_detail.php?name=%E6%88%B4%E9%80%B8&page={{page}}'],['周小沫','/author_detail.php?name=%E5%91%A8%E5%B0%8F%E6%B2%AB&page={{page}}'],['姽狐','/author_detail.php?name=%E5%A7%BD%E7%8B%90&page={{page}}'],['南晚姐姐','/author_detail.php?name=%E5%8D%97%E6%99%9A%E5%A7%90%E5%A7%90&page={{page}}'],['小馨','/author_detail.php?name=%E5%B0%8F%E9%A6%A8&page={{page}}'],['JOK','/author_detail.php?name=JOK&page={{page}}'],['小元','/author_detail.php?name=%E5%B0%8F%E5%85%83&page={{page}}'],['想睡觉','/author_detail.php?name=%E6%83%B3%E7%9D%A1%E8%A7%89&page={{page}}'],['多主播','/author_detail.php?name=%E5%A4%9A%E4%B8%BB%E6%92%AD&page={{page}}'],['芯嫒','/author_detail.php?name=%E8%8A%AF%E5%AB%92&page={{page}}'],['娆娆','/author_detail.php?name=%E5%A8%86%E5%A8%86&page={{page}}'],['小琳','/author_detail.php?name=%E5%B0%8F%E7%90%B3&page={{page}}'],['雅朵','/author_detail.php?name=%E9%9B%85%E6%9C%B5&page={{page}}'],['安安','/author_detail.php?name=%E5%AE%89%E5%AE%89&page={{page}}'],['芊芊','/author_detail.php?name=%E8%8A%8A%E8%8A%8A&page={{page}}'],['AD学姐','/author_detail.php?name=AD%E5%AD%A6%E5%A7%90&page={{page}}'],['浅月','/author_detail.php?name=%E6%B5%85%E6%9C%88&page={{page}}'],['晴儿','/author_detail.php?name=%E6%99%B4%E5%84%BF&page={{page}}'],['李二狗','/author_detail.php?name=%E6%9D%8E%E4%BA%8C%E7%8B%97&page={{page}}'],['不离','/author_detail.php?name=%E4%B8%8D%E7%A6%BB&page={{page}}'],['青青','/author_detail.php?name=%E9%9D%92%E9%9D%92&page={{page}}'],['沙拉','/author_detail.php?name=%E6%B2%99%E6%8B%89&page={{page}}'],['卿小妍','/author_detail.php?name=%E5%8D%BF%E5%B0%8F%E5%A6%8D&page={{page}}'],['珊珊','/author_detail.php?name=%E7%8F%8A%E7%8F%8A&page={{page}}'],['阿夜','/author_detail.php?name=%E9%98%BF%E5%A4%9C&page={{page}}'],['季姜','/author_detail.php?name=%E5%AD%A3%E5%A7%9C&page={{page}}'],['小晴','/author_detail.php?name=%E5%B0%8F%E6%99%B4&page={{page}}'],['小莫','/author_detail.php?name=%E5%B0%8F%E8%8E%AB&page={{page}}']];\nresult.push({title:\"分类\",type:\"select\",chars:[\"分类\",\"主播\"],default:tab,action:\"java.refreshExplore()\",style:{layout_flexGrow:1,layout_flexBasisPercent:1}});\nif(tab==\"分类\"){for(var i=0;i<cats.length;i++){result.push({title:cats[i][0],url:cats[i][1],style:{layout_flexGrow:1,layout_flexBasisPercent:0.3}})}}else{for(var i=0;i<hosts.length;i++){result.push({title:hosts[i][0],url:hosts[i][1],style:{layout_flexGrow:1,layout_flexBasisPercent:0.3}})}}\nJSON.stringify(result);\n</js>",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029204362,
-    "respondTime": 189419,
+    "respondTime": 187741,
     "ruleBookInfo": {
       "author": "a.book-author-link.1@text##.*主播：##",
       "kind": "a.book-author-link.0@text##.*分类：##",
@@ -275,7 +275,7 @@
     "ruleToc": {
       "chapterList": ".audio-item",
       "chapterName": ".audio-name@text##♪ ##",
-      "chapterUrl": "@js:String(book.bookUrl) + \"#\" + String(result)"
+      "chapterUrl": "@js:String(book.bookUrl) + \"#\"+ String(result)"
     },
     "searchUrl": "https://www.yssm5.xyz/search.php?q={{key}}&page={{page}}",
     "weight": 0
@@ -295,7 +295,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029370847,
     "loginUrl": "",
-    "respondTime": 189242,
+    "respondTime": 185268,
     "ruleBookInfo": {
       "author": "class.l15@text||class.p10-24@tag.a@text||class.book@tag.h2@text||tag.table.8@tag.tr.1@tag.td@text##发布时间.+|来源：\\s作者：|作品集",
       "coverUrl": "tag.tr@tag.img@src",
@@ -341,7 +341,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029408258,
     "loginUrl": "",
-    "respondTime": 196838,
+    "respondTime": 196316,
     "ruleBookInfo": {
       "intro": "&lrm;\n📖{{@@.entry-header@h1@text}}\n&lrm;\n&lrm;\n🏷️标签&nbsp;\n———————————————\n{{@@.post-tags@a@text}}",
       "kind": ".post-tags@a@text",
@@ -376,7 +376,7 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: json string can not be null or empty\n\n[自动检测] 详情链接含JS，交由App解析 | //适配洛亚橙版\n//官方阅读请使用下面正文规则\n<js> var result = chapter.url; var title = chapter.name; var htmlContent = '<html><head><meta name=\\\"viewport\\\" content=\\\"width=device-width\\\"><script src=\\\"https://cdn.jsdelivr.net/npm/hls.js@latest\\\"></script><style>body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ece9e6,#ffffff);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:20px;}.container{width:100%;max-width:800px;background:#fff;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.1);overflow:hidden;margin-bottom:20px;}h3{margin:0;padding:10px 20px;font-size:0.9em;background:#333;color:#fff;border-radius:10px 10px 0 0;}.video-container{width:100%;background:#000;position:relative;}video{width:100%;height:auto;display:block;}.info-container{padding:20px;}.info-container p{margin:10px 0;color:#555;}.info-container p span{font-weight:bold;color:#000;}</style></head><body><div class=\\\"container\\\"><div class=\\\"video-container\\\"><video id=\\\"video\\\" src=\\\"' + result + '\\\" poster=\\\"{{book.coverUrl}}\\\" controls></video></div></div><div class=\\\"info-container\\\"><p>🕵 主播：<span>{{book.name}}</span></p><p>🔖 标签：<span>{{book.kind}}</span></p><p>🏷 简介：<span></span></p></div><script>const video=document.getElementById(\\\"video\\\");let touchStartX=0;let touchStartY=0;let touchStartTime=0;let isLongPress=false;video.addEventListener(\\\"touchstart\\\",function(e){touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;touchStartTime=Date.now();isLongPress=false;});video.addEventListener(\\\"touchmove\\\",function(e){var deltaX=e.touches[0].clientX-touchStartX;var deltaY=e.touches[0].clientY-touchStartY;if(Math.abs(deltaX)>Math.abs(deltaY)&&!isLongPress){var duration=video.duration;var seekTime=video.currentTime+deltaX/50;video.currentTime=Math.min(Math.max(seekTime,0),duration);}e.preventDefault();});video.addEventListener(\\\"touchend\\\",function(e){var touchEndTime=Date.now();var touchDuration=touchEndTime-touchStartTime;if(touchDuration>500){isLongPress=true;var deltaX=e.changedTouches[0].clientX-touchStartX;var duration=video.duration;var seekTime=video.currentTime+deltaX/100;video.currentTime=Math.min(Math.max(seekTime,0),duration);}else{isLongPress=false;}});var hlsUrl=\\\"' + result + '\\\";if(Hls.isSupported()){var hls=new Hls();hls.loadSource(hlsUrl);hls.attachMedia(video);}else if(video.canPlayType(\\\"application/vnd.apple.mpegurl\\\")){video.src=hlsUrl;}</script></body></html>';\n var b64=java['base64Encode'](htmlContent);\n dataUrl = 'data:text/html;base64,' + b64;\nif(book.durChapterIndex==chapter.index){\n      java['startBrowser'](dataUrl, title);\n      java['toast']('正在加载视频\\n视频加载较慢，请耐心等待');\n      }\n    '【刷新正文】播放\\n✅直链:\\n' + `${result}`;\n//java.log(result)\n</js>",
+    "bookSourceComment": "// Error: json string can not be null or empty\n\n[自动检测] 详情链接含JS，交由App解析 | //适配洛亚橙版\n//官方阅读请使用下面正文规则\n<js> var result = chapter.url; var title = chapter.name; var htmlContent = '<html><head><meta name=\\\"viewport\\\"content=\\\"width=device-width\\\"><script src=\\\"https://cdn.jsdelivr.net/npm/hls.js@latest\\\"></script><style>body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ece9e6,#ffffff);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:20px;}.container{width:100%;max-width:800px;background:#fff;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.1);overflow:hidden;margin-bottom:20px;}h3{margin:0;padding:10px 20px;font-size:0.9em;background:#333;color:#fff;border-radius:10px 10px 0 0;}.video-container{width:100%;background:#000;position:relative;}video{width:100%;height:auto;display:block;}.info-container{padding:20px;}.info-container p{margin:10px 0;color:#555;}.info-container p span{font-weight:bold;color:#000;}</style></head><body><div class=\\\"container\\\"><div class=\\\"video-container\\\"><video id=\\\"video\\\"src=\\\"' + result + '\\\"poster=\\\"{{book.coverUrl}}\\\"controls></video></div></div><div class=\\\"info-container\\\"><p>🕵 主播：<span>{{book.name}}</span></p><p>🔖 标签：<span>{{book.kind}}</span></p><p>🏷 简介：<span></span></p></div><script>const video=document.getElementById(\\\"video\\\");let touchStartX=0;let touchStartY=0;let touchStartTime=0;let isLongPress=false;video.addEventListener(\\\"touchstart\\\",function(e){touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;touchStartTime=Date.now();isLongPress=false;});video.addEventListener(\\\"touchmove\\\",function(e){var deltaX=e.touches[0].clientX-touchStartX;var deltaY=e.touches[0].clientY-touchStartY;if(Math.abs(deltaX)>Math.abs(deltaY)&&!isLongPress){var duration=video.duration;var seekTime=video.currentTime+deltaX/50;video.currentTime=Math.min(Math.max(seekTime,0),duration);}e.preventDefault();});video.addEventListener(\\\"touchend\\\",function(e){var touchEndTime=Date.now();var touchDuration=touchEndTime-touchStartTime;if(touchDuration>500){isLongPress=true;var deltaX=e.changedTouches[0].clientX-touchStartX;var duration=video.duration;var seekTime=video.currentTime+deltaX/100;video.currentTime=Math.min(Math.max(seekTime,0),duration);}else{isLongPress=false;}});var hlsUrl=\\\"' + result + '\\\";if(Hls.isSupported()){var hls=new Hls();hls.loadSource(hlsUrl);hls.attachMedia(video);}else if(video.canPlayType(\\\"application/vnd.apple.mpegurl\\\")){video.src=hlsUrl;}</script></body></html>';\n var b64=java['base64Encode'](htmlContent);\n dataUrl = 'data:text/html;base64,' + b64;\nif(book.durChapterIndex==chapter.index){\n      java['startBrowser'](dataUrl, title);\n      java['toast']('正在加载视频\\n视频加载较慢，请耐心等待');\n      }\n    '【刷新正文】播放\\n✅直链:\\n' + `${result}`;\n//java.log(result)\n</js>",
     "bookSourceGroup": "网页能打开（VPN）,网站失效",
     "bookSourceName": "VirtualTaboo直播",
     "bookSourceType": 2,
@@ -389,7 +389,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\",\"Accept\":\"application/json, text/plain, */*\",\"Referer\":\"https://virtualtaboo.live\"}",
     "lastUpdateTime": 1798029430293,
     "loginUrl": "https://zh.virtualtaboo.live",
-    "respondTime": 184914,
+    "respondTime": 186606,
     "ruleBookInfo": {
       "coverUrl": "$.user.user.previewUrl",
       "intro": "&nbsp;&nbsp;\n👸🏻姓名:{{$.user.user.name}}\n性别:{{$.user.user.broadcastGender}}\n年龄:{{$.user.user.age}}岁\n出生日期:{{$.user.user.birthDate}}\n🆔::{{$.user.user.id}}\n在线状态:{{$.user.user.isOnline}}     false=离线       true=在线\n直播计划:{{$.cam.nearest.day}}{{$.cam.nearest.period}}\n收藏人数:{{$.user.user.favoritedCount}}人\n国家:{{$.user.user.country}}  地区:{{$.user.user.region}}  城市:{{$.user.user.city}}\n语言:{{$.user.user.languages}}\n主播评分:{{$.user.user.ratingPrivate}}\n评分数量:{{$.user.user.ratingPrivateUsers}}\n主播排名:{{$.user.currPosition}}\n主播积分:{{$.user.currPoints}}\n上次离线时间:{{$.user.user.offlineStatusUpdatedAt}}\n离线留言:{{$.user.user.offlineStatus}}\n直播介绍:{{$.cam.topic}}\n直播公告:{{$.user.user.offlineStatus}}\n个人描述:{{$.user.user.description}}\n社交媒体\nx:{{$.user.socialLinks.twitter}}\ninstagram:{{$.user.socialLinks.instagram}}\nsnapchat:{{$.user.socialLinks.snapchat}}\nxhamster:{{$.user.socialLinks.xhamster}}\nfancentro:{{$.user.socialLinks.fancentro}}\nxhamsterPornstar:{{$.user.socialLinks.xhamsterPornstar}}\nmyClub:{{$.user.socialLinks.myClub}}",
@@ -397,7 +397,7 @@
       "tocUrl": "https://zh.virtualtaboo.live/api/front/v1/broadcasts/{{$.user.user.username}}?uniq="
     },
     "ruleContent": {
-      "content": "<js> var result = chapter.url; var title = chapter.name; var htmlContent = '<html><head><meta name=\\\"viewport\\\" content=\\\"width=device-width\\\"><script src=\\\"https://cdn.jsdelivr.net/npm/hls.js@latest\\\"></script><style>body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ece9e6,#ffffff);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:20px;}.container{width:100%;max-width:800px;background:#fff;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.1);overflow:hidden;margin-bottom:20px;}h3{margin:0;padding:10px 20px;font-size:0.9em;background:#333;color:#fff;border-radius:10px 10px 0 0;}.video-container{width:100%;background:#000;position:relative;}video{width:100%;height:auto;display:block;}.info-container{padding:20px;}.info-container p{margin:10px 0;color:#555;}.info-container p span{font-weight:bold;color:#000;}</style></head><body><div class=\\\"container\\\"><div class=\\\"video-container\\\"><video id=\\\"video\\\" src=\\\"' + result + '\\\" poster=\\\"{{book.coverUrl}}\\\" controls></video></div></div><div class=\\\"info-container\\\"><p>🕵 主播：<span>{{book.name}}</span></p><p>🔖 标签：<span>{{book.kind}}</span></p><p>🏷 简介：<span></span></p></div><script>const video=document.getElementById(\\\"video\\\");let touchStartX=0;let touchStartY=0;let touchStartTime=0;let isLongPress=false;video.addEventListener(\\\"touchstart\\\",function(e){touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;touchStartTime=Date.now();isLongPress=false;});video.addEventListener(\\\"touchmove\\\",function(e){var deltaX=e.touches[0].clientX-touchStartX;var deltaY=e.touches[0].clientY-touchStartY;if(Math.abs(deltaX)>Math.abs(deltaY)&&!isLongPress){var duration=video.duration;var seekTime=video.currentTime+deltaX/50;video.currentTime=Math.min(Math.max(seekTime,0),duration);}e.preventDefault();});video.addEventListener(\\\"touchend\\\",function(e){var touchEndTime=Date.now();var touchDuration=touchEndTime-touchStartTime;if(touchDuration>500){isLongPress=true;var deltaX=e.changedTouches[0].clientX-touchStartX;var duration=video.duration;var seekTime=video.currentTime+deltaX/100;video.currentTime=Math.min(Math.max(seekTime,0),duration);}else{isLongPress=false;}});var hlsUrl=\\\"' + result + '\\\";if(Hls.isSupported()){var hls=new Hls();hls.loadSource(hlsUrl);hls.attachMedia(video);}else if(video.canPlayType(\\\"application/vnd.apple.mpegurl\\\")){video.src=hlsUrl;}</script></body></html>';\n var b64=java['base64Encode'](htmlContent);\n dataUrl = 'data:text/html;base64,' + b64;\nif(book.durChapterIndex==chapter.index){\n      java['startBrowser'](dataUrl, title);\n      java['toast']('正在加载视频\\n视频加载较慢，请耐心等待');\n      }\n    '【刷新正文】播放\\n✅直链:\\n' + `${result}`;\n//java.log(result)\n</js>"
+      "content": "<js> var result = chapter.url; var title = chapter.name; var htmlContent = '<html><head><meta name=\\\"viewport\\\"content=\\\"width=device-width\\\"><script src=\\\"https://cdn.jsdelivr.net/npm/hls.js@latest\\\"></script><style>body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ece9e6,#ffffff);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:20px;}.container{width:100%;max-width:800px;background:#fff;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.1);overflow:hidden;margin-bottom:20px;}h3{margin:0;padding:10px 20px;font-size:0.9em;background:#333;color:#fff;border-radius:10px 10px 0 0;}.video-container{width:100%;background:#000;position:relative;}video{width:100%;height:auto;display:block;}.info-container{padding:20px;}.info-container p{margin:10px 0;color:#555;}.info-container p span{font-weight:bold;color:#000;}</style></head><body><div class=\\\"container\\\"><div class=\\\"video-container\\\"><video id=\\\"video\\\"src=\\\"' + result + '\\\"poster=\\\"{{book.coverUrl}}\\\"controls></video></div></div><div class=\\\"info-container\\\"><p>🕵 主播：<span>{{book.name}}</span></p><p>🔖 标签：<span>{{book.kind}}</span></p><p>🏷 简介：<span></span></p></div><script>const video=document.getElementById(\\\"video\\\");let touchStartX=0;let touchStartY=0;let touchStartTime=0;let isLongPress=false;video.addEventListener(\\\"touchstart\\\",function(e){touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY;touchStartTime=Date.now();isLongPress=false;});video.addEventListener(\\\"touchmove\\\",function(e){var deltaX=e.touches[0].clientX-touchStartX;var deltaY=e.touches[0].clientY-touchStartY;if(Math.abs(deltaX)>Math.abs(deltaY)&&!isLongPress){var duration=video.duration;var seekTime=video.currentTime+deltaX/50;video.currentTime=Math.min(Math.max(seekTime,0),duration);}e.preventDefault();});video.addEventListener(\\\"touchend\\\",function(e){var touchEndTime=Date.now();var touchDuration=touchEndTime-touchStartTime;if(touchDuration>500){isLongPress=true;var deltaX=e.changedTouches[0].clientX-touchStartX;var duration=video.duration;var seekTime=video.currentTime+deltaX/100;video.currentTime=Math.min(Math.max(seekTime,0),duration);}else{isLongPress=false;}});var hlsUrl=\\\"' + result + '\\\";if(Hls.isSupported()){var hls=new Hls();hls.loadSource(hlsUrl);hls.attachMedia(video);}else if(video.canPlayType(\\\"application/vnd.apple.mpegurl\\\")){video.src=hlsUrl;}</script></body></html>';\n var b64=java['base64Encode'](htmlContent);\n dataUrl = 'data:text/html;base64,' + b64;\nif(book.durChapterIndex==chapter.index){\n      java['startBrowser'](dataUrl, title);\n      java['toast']('正在加载视频\\n视频加载较慢，请耐心等待');\n      }\n    '【刷新正文】播放\\n✅直链:\\n' + `${result}`;\n//java.log(result)\n</js>"
     },
     "ruleExplore": {
       "bookList": "$.models[*]",
@@ -436,7 +436,7 @@
     "enabledExplore": true,
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029909727,
-    "respondTime": 186888,
+    "respondTime": 184043,
     "ruleBookInfo": {
       "author": "id.info@tag.p.0@tag.a@text",
       "coverUrl": "id.fmimg@img@src",
@@ -484,7 +484,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798030065395,
     "loginUrl": "",
-    "respondTime": 185396,
+    "respondTime": 184915,
     "ruleBookInfo": {
       "author": "//meta[@property=\"og:novel:author\"]/@content",
       "coverUrl": "//meta[@property=\"og:image\"]/@content",
