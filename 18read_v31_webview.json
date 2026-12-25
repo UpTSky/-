@@ -1,0 +1,43 @@
+[
+  {
+    "bookSourceName": "歡享小說 (V31原版字体零转码版)",
+    "bookSourceGroup": "精品小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://18read.net",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\"}",
+    "searchUrl": "@js:java.put('kw',key);baseUrl+'/api/search,'+JSON.stringify({method:'POST',body:'query='+encodeURIComponent(key),headers:{'X-Requested-With':'XMLHttpRequest','Referer':baseUrl+'/'},webView:true});",
+    "ruleSearch": {
+      "bookList": ".listBox .listItem",
+      "name": "h3.itemName@text",
+      "author": ".itemAuthor@ownText",
+      "kind": ".itemAuthor em@text&&.listImgBox em@text",
+      "intro": ".itemDesc@text",
+      "coverUrl": ".listImgBox img@data-src",
+      "bookUrl": "@href"
+    },
+    "ruleBookInfo": {
+      "init": "@js:function fetchWithQbv(u){\n  var h=String(java.ajax(u));\n  if(h&&h.indexOf(\"qbv=\")!==-1){\n    var m=h.match(/var\\s+p\\s*=\\s*(\\[[^\\]]+\\])/);\n    if(m){\n      var a=JSON.parse(m[1]),v=\"\";\n      for(var i=0;i<a.length;i++)v+=a[i].split(\"\").reverse().join(\"\");\n      cookie.setCookie(u.match(/^https?:\\/\\/[^\\/]+/)[0],\"qbv=\"+v+\"; qbj=1; path=/\");\n      h=String(java.ajax(u));\n    }\n  }\n  return h;\n}result.indexOf('qbv=')!==-1?fetchWithQbv(baseUrl):result;",
+      "name": "h1.bookTitle@text",
+      "author": ".metaAuthor a@text",
+      "kind": ".bookTags a@text&&.metaStatus strong@text",
+      "wordCount": ".bookStats .statItem:nth-child(3) .statValue@text##$##章",
+      "intro": "#introText@text",
+      "tocUrl": "@js:baseUrl.replace(/\\/$/,'')+'/catalog'"
+    },
+    "ruleToc": {
+      "preUpdateJs": "function fetchWithQbv(u){\n  var h=String(java.ajax(u));\n  if(h&&h.indexOf(\"qbv=\")!==-1){\n    var m=h.match(/var\\s+p\\s*=\\s*(\\[[^\\]]+\\])/);\n    if(m){\n      var a=JSON.parse(m[1]),v=\"\";\n      for(var i=0;i<a.length;i++)v+=a[i].split(\"\").reverse().join(\"\");\n      cookie.setCookie(u.match(/^https?:\\/\\/[^\\/]+/)[0],\"qbv=\"+v+\"; qbj=1; path=/\");\n      h=String(java.ajax(u));\n    }\n  }\n  return h;\n}result&&result.indexOf('qbv=')!==-1?fetchWithQbv(baseUrl):result;",
+      "chapterList": "ul.snCatalogList li a",
+      "chapterName": "@js:String(result.select('.cName').text())+' ['+String(result.select('.cState').text())+']'",
+      "chapterUrl": "@href",
+      "nextTocUrl": "#snCatTabs a:not(.active)@href"
+    },
+    "ruleContent": {
+      "content": "#chapter-content p@html",
+      "webView": true,
+      "webJs": "document.querySelectorAll(\"button,.qb-seal-tip\").forEach(e=>e.remove());document.body.innerHTML;"
+    },
+    "concurrentRate": "300"
+  }
+]

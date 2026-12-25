@@ -1,0 +1,41 @@
+[
+  {
+    "bookSourceName": "歡享小說 (V32原版字体直出渲染版)",
+    "bookSourceGroup": "精品小说",
+    "bookSourceType": 2,
+    "bookSourceUrl": "https://18read.net",
+    "enabled": true,
+    "enabledExplore": true,
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\"}",
+    "searchUrl": "@js:java.put('kw',key);baseUrl+'/api/search,'+JSON.stringify({method:'POST',body:'query='+encodeURIComponent(key),headers:{'X-Requested-With':'XMLHttpRequest','Referer':baseUrl+'/'},webView:true});",
+    "ruleSearch": {
+      "bookList": ".listBox .listItem",
+      "name": "h3.itemName@text",
+      "author": ".itemAuthor@ownText",
+      "kind": ".itemAuthor em@text&&.listImgBox em@text",
+      "intro": ".itemDesc@text",
+      "coverUrl": ".listImgBox img@data-src",
+      "bookUrl": "@href"
+    },
+    "ruleBookInfo": {
+      "init": "@js:function fetchWithQbv(u){\n  var h=String(java.ajax(u));\n  if(h&&h.indexOf(\"qbv=\")!==-1){\n    var m=h.match(/var\\s+p\\s*=\\s*(\\[[^\\]]+\\])/);\n    if(m){\n      var a=JSON.parse(m[1]),v=\"\";\n      for(var i=0;i<a.length;i++)v+=a[i].split(\"\").reverse().join(\"\");\n      cookie.setCookie(u.match(/^https?:\\/\\/[^\\/]+/)[0],\"qbv=\"+v+\"; qbj=1; path=/\");\n      h=String(java.ajax(u));\n    }\n  }\n  return h;\n}result.indexOf('qbv=')!==-1?fetchWithQbv(baseUrl):result;",
+      "name": "h1.bookTitle@text",
+      "author": ".metaAuthor a@text",
+      "kind": ".bookTags a@text&&.metaStatus strong@text",
+      "wordCount": ".bookStats .statItem:nth-child(3) .statValue@text##$##章",
+      "intro": "#introText@text",
+      "tocUrl": "@js:baseUrl.replace(/\\/$/,'')+'/catalog'"
+    },
+    "ruleToc": {
+      "preUpdateJs": "function fetchWithQbv(u){\n  var h=String(java.ajax(u));\n  if(h&&h.indexOf(\"qbv=\")!==-1){\n    var m=h.match(/var\\s+p\\s*=\\s*(\\[[^\\]]+\\])/);\n    if(m){\n      var a=JSON.parse(m[1]),v=\"\";\n      for(var i=0;i<a.length;i++)v+=a[i].split(\"\").reverse().join(\"\");\n      cookie.setCookie(u.match(/^https?:\\/\\/[^\\/]+/)[0],\"qbv=\"+v+\"; qbj=1; path=/\");\n      h=String(java.ajax(u));\n    }\n  }\n  return h;\n}result&&result.indexOf('qbv=')!==-1?fetchWithQbv(baseUrl):result;",
+      "chapterList": "ul.snCatalogList li a",
+      "chapterName": "@js:String(result.select('.cName').text())+' ['+String(result.select('.cState').text())+']'",
+      "chapterUrl": "@href",
+      "nextTocUrl": "#snCatTabs a:not(.active)@href"
+    },
+    "ruleContent": {
+      "content": "@js:(function(){\n  function fetchWithQbv(u){\n  var h=String(java.ajax(u));\n  if(h&&h.indexOf(\"qbv=\")!==-1){\n    var m=h.match(/var\\s+p\\s*=\\s*(\\[[^\\]]+\\])/);\n    if(m){\n      var a=JSON.parse(m[1]),v=\"\";\n      for(var i=0;i<a.length;i++)v+=a[i].split(\"\").reverse().join(\"\");\n      cookie.setCookie(u.match(/^https?:\\/\\/[^\\/]+/)[0],\"qbv=\"+v+\"; qbj=1; path=/\");\n      h=String(java.ajax(u));\n    }\n  }\n  return h;\n}\n  var html=result.indexOf(\"qbv=\")!==-1?fetchWithQbv(baseUrl):result;\n  var doc=org.jsoup.Jsoup.parse(html);\n  doc.select(\"button,svg,script,style,#rdApptip,.qb-seal-tip,.svip-tip,.ad-box\").remove();\n  var box=doc.selectFirst(\"#qbSeal\"),main=doc.selectFirst(\"#chapter-content\")||doc.selectFirst(\"#readContent\");\n  if(!main)return doc.body().text();\nvar fu=seal.attr(\"data-fu\")||\"\";\nvar fullFu=fu?(fu.indexOf(\"http\")===0?fu:root+fu):\"\";\nvar ads=[\"不想再被广告打断\",\"被倒数消耗耐心\",\"升级 SVIP\",\"一份盒饭\",\"正文載入中\"];\nvar ps=main.select(\"p\"),out=[];\nfor(var i=0;i<ps.size();i++){\n  var t=String(ps.get(i).text()).trim();\n  if(!t)continue;\n  var bad=false;\n  for(var a=0;a<ads.length;a++){if(t.indexOf(ads[a])!==-1){bad=true;break;}}\n  if(!bad)out.push(\"<p>\"+t+\"</p>\");\n}\nvar css=fullFu?\"@font-face{font-family:QBF;src:url('\"+fullFu+\"');}body{font-family:QBF,sans-serif;background:#1a1a1a;color:#ccc;font-size:20px;line-height:1.8;padding:16px;}\":\"body{background:#1a1a1a;color:#ccc;font-size:20px;line-height:1.8;padding:16px;}\";\nreturn \"<html><head><meta name='viewport' content='width=device-width,initial-scale=1'><style>\"+css+\"</style></head><body>\"+out.join(\"\")+\"</body></html>\";\n})();"
+    },
+    "concurrentRate": "300"
+  }
+]
