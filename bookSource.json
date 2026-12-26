@@ -1,0 +1,53 @@
+[
+  {
+    "bookSourceComment": "// Error: No results for path: $['model']\n\n[自动检测] 发现页触发CF盾 | ",
+    "bookSourceGroup": "网页能打开（VPN）",
+    "bookSourceName": "📻 UAA有声[需WebView过盾]",
+    "bookSourceType": 1,
+    "bookSourceUrl": "https://uaa.com",
+    "customOrder": 10320,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "[{'title':'分类 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'有声小说','url':'https://api.uaa.com/audio/app/audio/search?category=有声小说&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'淫词艳曲','url':'https://api.uaa.com/audio/app/audio/search?category=淫词艳曲&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'激情骚麦','url':'https://api.uaa.com/audio/app/audio/search?category=激情骚麦&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'寸止训练','url':'https://api.uaa.com/audio/app/audio/search?category=寸止训练&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'时长 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'短篇','url':'https://api.uaa.com/audio/app/audio/search?duration=1&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'中篇','url':'https://api.uaa.com/audio/app/audio/search?duration=2&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'长篇','url':'https://api.uaa.com/audio/app/audio/search?duration=3&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'来源 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'原创首发','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25&source=1','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'会员上传','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25&source=2','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'状态 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'已完结','url':'https://api.uaa.com/audio/app/audio/search?finished=1&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'连载中','url':'https://api.uaa.com/audio/app/audio/search?finished=0&page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.4}},\n{'title':'时段 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'今日','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&period=1&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'本周','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&period=2&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'本月','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&period=3&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.25}},\n{'title':'评分 • 全部','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:1}},\n{'title':'＞4','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&score=4&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.2}},\n{'title':'＞3','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&score=3&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.2}},\n{'title':'＞2','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&score=2&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.2}},\n{'title':'＞1','url':'https://api.uaa.com/audio/app/audio/search?page={{page}}&score=1&size=25','style':{layout_flexGrow:1,layout_flexBasisPercent:0.2}}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
+    "lastUpdateTime": 1798029717250,
+    "respondTime": 182151,
+    "ruleBookInfo": {
+      "author": "authors",
+      "coverUrl": "coverUrl",
+      "init": "model",
+      "intro": "",
+      "kind": "categories&&updateTime##T.*",
+      "lastChapter": "latestUpdate",
+      "name": "title",
+      "tocUrl": "/audio/app/audio/catalog/{{$.id}}",
+      "wordCount": "@js:{{$.finished}}=='0'?'连载':'完结';"
+    },
+    "ruleContent": {
+      "content": "model.url",
+      "imageStyle": ""
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "authors",
+      "bookList": ".[?(@.title)]",
+      "bookUrl": "/audio/app/audio/intro?id={{$.id}}",
+      "coverUrl": "coverUrl",
+      "intro": "",
+      "kind": "categories&&updateTime##T.*",
+      "lastChapter": "latestUpdate",
+      "name": "title",
+      "wordCount": "@js:{{$.finished}}=='0'?'连载':'完结';"
+    },
+    "ruleToc": {
+      "chapterList": ".[?(@.title)]",
+      "chapterName": "title",
+      "chapterUrl": "/audio/app/audio/chapter?id={{$.id}}&viewId=16755023882598961",
+      "isVip": "",
+      "updateTime": "onlineTime##T.*"
+    },
+    "searchUrl": "https://api.uaa.com/audio/app/audio/search?keyword={{key}}&page={{page}}&size=10",
+    "weight": 0
+  }
+]
