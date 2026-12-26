@@ -1,227 +1,7 @@
 [
   {
-    "bookSourceComment": "// Error: Expected to find an object with property ['data'] in path $ but found 'java.lang.String'. This is not a json object according to the JsonProvider: 'com.jayway.jsonpath.spi.json.JsonSmartJsonProvider'.\n\n[自动检测] 含JS加密规则，交由App解析 | 因为目录下一页不知道更好的写法，所以遇到章节太多的书可能会失败，保证网络流畅多进几次，能加载上\n完结分类原始数据就是重复的不会写去重不需要可删除",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "米国度👿",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.scirym.club/",
-    "customOrder": 1393,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "                  🍀所有标签完结🍀  会重复      ::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"59\",\"2\",\"5\",\"9\",\"13\",\"14\",\"15\",\"16\",\"17\",\"18\",\"19\",\"22\",\"28\",\"29\",\"30\",\"31\",\"32\",\"33\",\"44\",\"34\",\"35\",\"36\",\"37\",\"38\",\"39\",\"40\",\"43\",\"45\",\"46\",\"47\",\"48\",\"49\",\"50\",\"51\",\"52\",\"53\",\"54\",\"55\",\"56\",\"57\",\"58\",\"60\",\"61\",\"62\",\"63\",\"64\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n.                   🍀BL🌹青文学🍀                  . ::\n懸疑推理::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"2\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}        \n東方玄幻::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"5\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n武林::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"9\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n宮廷謀略::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"13\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}    \n相愛相殺::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"14\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}   \n青春校園::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"15\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}   \n都市職場::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"16\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}  \n制服::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"17\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}   \n黑道::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"18\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}      \n娛樂圈::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"19\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}        \n網遊系統::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"22\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}        \n生子::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"28\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}        \n甜寵 🍭::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"29\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}      \n禁忌::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"30\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n強強::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"31\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\nBDSM::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"32\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}                  \n破鏡重圓::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"33\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}      \n強制::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"34\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}     \n穿越::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"35\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}     \n架空::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"36\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}      \n種田宅鬥::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"37\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n古代::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"38\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n民國::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"39\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n現代::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"40\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n動物::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"43\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n西方奇幻::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"44\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n恐怖暗黑::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"45\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n鬼怪傳說::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"46\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n年下::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"47\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\nABO::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"48\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n🚗::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"49\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\nNP::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"50\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n搞笑::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"51\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n虐戀情深::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"52\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n重生::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"53\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n未來科幻::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"54\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n多時代::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"55\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n心情隨筆::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"56\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n强势攻::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"57\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n虛擬空間::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"58\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n漫畫::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"59\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n同人::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"60\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n百合::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"61\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\nGB::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"62\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n哨兵嚮導::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"63\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}\n2022虎虎生风::https://www.scirym.club/search/search,{\"body\":{\"page_limit\":12,\"text\":\"\",\"category\":[\"1\",\"3\"],\"genres\":[\"64\"],\"status\":0,\"word\":0,\"time\":\"\",\"sort\":\"desc\",\"sort_type\":1,\"page\":{{page}}},\"method\":\"POST\"}",
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1798027823845,
-    "respondTime": 185858,
-    "ruleBookInfo": {
-      "init": "$.data",
-      "intro": ".long_summary",
-      "kind": "{{$.category}},{{$.geners##\\[|\\]|\\\"}},阅读:{{$.view_count}},{{$.finish_type}}",
-      "lastChapter": "",
-      "tocUrl": "$.id\n\n<js>\njava.put('bid',result);\n\n\n   \n   var ua = \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.120 Safari/537.36\";\n    var headers = {\"User-Agent\": ua};\n    var body ='{\"page_limit\":12,\"id\":'+result+',\"sort\":\"asc\",\"page\":1}';\n    var option = {\n        \n        \"method\": \"POST\",\n        \"body\": String(body),\n        \"headers\": headers,\n   \n    };\n    \"https://www.scirym.club/novels/menu,\" + JSON.stringify(option)\n\n</js>\n\n"
-    },
-    "ruleContent": {
-      "content": ".wysiwyg.0@html"
-    },
-    "ruleExplore": {
-      "author": "",
-      "bookList": "",
-      "name": ""
-    },
-    "ruleSearch": {
-      "author": ".pen_name",
-      "bookList": "$.data.list",
-      "bookUrl": "$.id\n\n<js>\n\n   var ua = \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.120 Safari/537.36\";\n    var headers = {\"User-Agent\": ua};\n    var body = \"null\";\n    var option = {\n        \n        \"method\": \"POST\",\n        \"body\": String(body),\n        \"headers\": headers,\n   \n    };\n    \"https://www.scirym.club/authors/api_novel_detailed/\"+result+\",\" + JSON.stringify(option)\n\n</js>",
-      "coverUrl": ".image",
-      "intro": ".short_summary",
-      "kind": "{{$.category_name}},{{$.genres##\\[|\\]|\\\"}},阅读:{{$.view_count}}",
-      "name": ".novel_title",
-      "wordCount": "{{$.word_count}}"
-    },
-    "ruleToc": {
-      "chapterList": "$.data.list",
-      "chapterName": ".title",
-      "chapterUrl": "$.id\n<js>\n\n\n\n\n\"https://www.scirym.club/chapters/\"+result\n</js>",
-      "nextTocUrl": "\n\n<js>\n\nsid=java.get('bid');\ns=result.match(/page\": (.*?)\\,/)[1];\nqs=result.match(/total_page\": (.*?)\\,/)[1];\nqs=parseInt(qs*1+1)\ns=parseInt(s*1+1)\n\nif(s < qs){String(s);\n\tvar ua = \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/77.0.3865.120 Safari/537.36\";\n    var headers = {\"User-Agent\": ua};\n    var body ='{\"page_limit\":12,\"id\":'+sid+',\"sort\":\"asc\",\"page\":'+s+'}';\n    var option = {\n        \n        \"method\": \"POST\",\n        \"body\": String(body),\n        \"headers\": headers,\n   \n    };\n    \"https://www.scirym.club/novels/menu,\" + JSON.stringify(option)\n}\n</js>\n"
-    },
-    "searchUrl": "https://www.scirym.club/search/search,{\n  \"body\": {\"page_limit\": 12,\"text\":\"{{key}}\",\"category\": [3,1],\"genres\": [],\"status\": 0,\"word\": 0,\"time\": \"\",\"sort\":\"desc\",\"sort_type\": \"1\",\"page\": {{page}}},\n  \"method\": \"POST\",\"headers\":{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36\",\"Content-Length\":\"131\"}\n  \n}\n",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "// Error: json string can not be null or empty\n\n[自动检测] 含JS加密规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "飞卢小说",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://b.faloo.com/",
-    "bookUrlPattern": "",
-    "customOrder": 2004,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "[\n{\"title\": \"男频人气\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/popularity.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频新书\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/new.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频推荐\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/reco.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频收藏\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/collect.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频好评\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/praise.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频热搜\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/hotsearch.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"男频完结\",\"url\":\"http://statics.ywpxg.com/static/ranking/1/1/finish.json\",\"style\": {\"layout_flexBasisPercent\":0.3}},\n\n{\"title\": \"科幻小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n\n{\"title\": \"科幻热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/21/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"科幻新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/21/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"科幻好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/21/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"科幻完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/21/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"玄幻小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n\n{\"title\": \"玄幻热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/13/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"玄幻新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/13/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"玄幻好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/13/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"玄幻完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/13/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"奇幻小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"奇幻热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/17/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"奇幻新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/17/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"奇幻好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/17/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"奇幻完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/17/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"武侠小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n\n{\"title\": \"武侠热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/10/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"武侠新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/10/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"武侠好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/10/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"武侠完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/10/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"仙侠小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"仙侠热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/18/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"仙侠新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/18/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"仙侠好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/18/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"仙侠完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/18/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"都市小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"都市热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/12/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"都市新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/12/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"都市好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/12/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n\n{\"title\": \"都市完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/12/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"历史小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"历史热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/15/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"历史新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/15/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"历史好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/15/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n{\"title\": \"历史完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/15/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"军事小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"军事热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/19/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"军事新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/19/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"军事好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/19/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n{\"title\": \"军事完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/19/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"游戏小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"游戏热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/11/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"游戏新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/11/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"游戏好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/11/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n{\"title\": \"游戏完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/11/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"灵异小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n{\"title\": \"灵异热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/22/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"灵异新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/22/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"灵异好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/22/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n{\"title\": \"灵异完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/22/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"其他小说\",\"url\":\"\",\"style\": {\"layout_flexBasisPercent\":1}},\n\n{\"title\": \"其它热门\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/16/hot/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n\n{\"title\": \"其它新书\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/16/new/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}},\n{\"title\": \"其它好评\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/16/praise/{{page}}.json\",\"style\": {\"layout_flexGrow\":1,\"layout_wrapBefore\": true}},\n{\"title\": \"其它完结\",\"url\":\"http://statics.ywpxg.com/static/book/category/1/16/finish/{{page}}.json\",\"style\": {\"layout_flexGrow\":1}}\n]",
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1798028316066,
-    "loginUrl": "",
-    "respondTime": 180886,
-    "ruleBookInfo": {
-      "author": "$.aliasAuthor",
-      "coverUrl": "$.picture",
-      "init": "<js>\nresult=java.getZipStringContent(baseUrl,\"detail.json\")\n//java.log(result);\n</js>$.data",
-      "intro": "\n&nbsp;{{var zj=String(java.getString('$.protagonist'));if(zj){'主角：'+zj};}}\n更新日期：👉{{$.chapterUpdateTime}}👈\n{{$.intro}}##👉.*(\\d{4}-\\d{2}-\\d{2}).*👈##👉$1👈",
-      "kind": "$.categoryName&&$.score&&$.bookStatus&&$..tagName",
-      "lastChapter": "$.chapterName",
-      "name": "$.name",
-      "wordCount": "$.wordNum"
-    },
-    "ruleContent": {
-      "content": "<js>\nif(result.indexOf(\"404 Not Found\")!=-1){result=\"\";}\nresult</js>"
-    },
-    "ruleExplore": {},
-    "ruleSearch": {
-      "author": "$.author",
-      "bookList": "$.data.list||$.data[*]",
-      "bookUrl": "<js>\nvar bid=parseInt(java.getString('$.bookId'));\n\nif(!bid>0){\nbid=parseInt(java.getString('$.id'));\n}\njava.put(\"bid\",bid);\nvar subpath=parseInt((1999+bid)/2000);\nvar url=\"http://statics.ywpxg.com/static/book/zip/\"+subpath+\"/\"+bid+\".zip\";\n//java.log(url)\nresult=url;</js>",
-      "coverUrl": "$.picture",
-      "intro": "$.intro",
-      "kind": "$.categoryName&&$.bookStatus&&$.score&&$.protagonist",
-      "lastChapter": "$.chapterName",
-      "name": "$.name",
-      "wordCount": "$.wordNum"
-    },
-    "ruleToc": {
-      "chapterList": "<js>\nresult=java.getZipStringContent(baseUrl,\"chapter.json\")\n//java.log(result);\n</js>$.data[*]",
-      "chapterName": "$.name##[(（【].*?[】）)]$",
-      "chapterUrl": "$.content_url"
-    },
-    "searchUrl": "/api/v1/novelsearch?content={{key}}&pageIndex={{page}}&pageSize=20",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "// Error: json string can not be null or empty\n\n[自动检测] 详情链接含JS，交由App解析 | // Error: json string can not be null or empty",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "酷匠网吧",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://app.kujiang.com",
-    "customOrder": 2249,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "[{\"title\":\"玄幻\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=1&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"都市\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=2&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"校园\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=3&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"灵异\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=4&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"仙侠\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=5&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"网游\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=6&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"武侠\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=7&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"奇幻\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=8&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.29}},\n{\"title\":\"科幻\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=9&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"军事\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=10&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"历史\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=11&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"体育\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=12&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"二次元\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=13&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"出版\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=25&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"短篇\",\"url\":\"https://app.kujiang.com/v1/library/get_category_list?category_id=28&page={{page}}&class=m&finish=3\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1798028887407,
-    "respondTime": 190397,
-    "ruleBookInfo": {
-      "author": "penname",
-      "coverUrl": "big_cover_img_url",
-      "init": "$.body.bookinfo",
-      "intro": "&nbsp;🏷️   {{$.tags}}{{'\\n'+'​'}}\n{{$.intro}}",
-      "kind": "{{$.category}},{{java.timeFormat(java.getString('$.u_time')*1000)}}##\\s.*",
-      "lastChapter": "v_u_chapter",
-      "name": "v_book",
-      "tocUrl": "<js>\npost={\n\"headers\":{\"platform\":\"android\",\"version\":\"3.9.17\"}\n}\njava.put(\"bid\",{{$.book}})\nurl=\"https://app.kujiang.com/v1/book/catalog?book=\"+{{$.book}}+\",\"+JSON.stringify(post)\n</js>",
-      "wordCount": "public_size"
-    },
-    "ruleContent": {
-      "content": "<js>\njms=JSON.parse(result);\njm=String(jms.body.content).split(\"a2o@\");\nfunction formatSeconds(value) { \nvar theTime = parseInt(value);// 秒 \nvar theTime1 = 0;// 分 \nvar theTime2 = 0;// 小时 \nif(theTime > 60) { \ntheTime1 = parseInt(theTime/60); \ntheTime = parseInt(theTime%60); \nif(theTime1 > 60) { \ntheTime2 = parseInt(theTime1/60); \ntheTime1 = parseInt(theTime1%60); } } \nvar result = \"\"+parseInt(theTime)+\"秒\"; \nif(theTime1 > 0) { \nresult = \"\"+parseInt(theTime1)+\"分\"+result; } \nif(theTime2 > 0) { \nresult = \"\"+parseInt(theTime2)+\"小时\"+result; } \nreturn result; } \nif(jm.length>1){\nkey=\"S3VqaWFuZ0FwcDc0NzYwNQ==\";\niv=jm[0];\ndata=jm[1];\nvar javaImport = new JavaImporter();\njavaImport.importPackage(\n    Packages.java.lang,\n    Packages.java.io,\n    Packages.java.util,\n    Packages.java.util.zip\n);\nwith(javaImport) {\n    function decode(content) {\n        decode = Base64.getDecoder().decode(String(content));\n             byteArrayOutputStream = new ByteArrayOutputStream();\n             byteArrayInputStream = new ByteArrayInputStream(decode);\n            gZIPInputStream = new GZIPInputStream(byteArrayInputStream);\n            bArr = String(\" \").getBytes(); \n            while (true) {\n                read = gZIPInputStream.read(bArr);\n                if (read > 0) {\n                    byteArrayOutputStream.write(bArr, 0, read);\n                } else {\n                    gZIPInputStream.close();\n                    byteArrayInputStream.close();\n                    byteArrayOutputStream.close();\n                    return byteArrayOutputStream.toString();\n                }\n          }\n    }\n}\n\ndecode(java.aesBase64DecodeToString(data,java.base64Decode(key),\"AES/CBC/PKCS5Padding\",java.base64Decode(iv)))}\nelse{\"新章节需要解封\\n\"+\"解锁时间还需：\"+formatSeconds(String(jms.body.left_seconds))}\n</js>",
-      "nextContentUrl": ""
-    },
-    "ruleExplore": {
-      "author": "penname",
-      "bookList": "$.body",
-      "bookUrl": "https://app.kujiang.com/v1/book/get_book_infos?from=search&subsite=m&book={{$.book}}",
-      "coverUrl": "img_url",
-      "intro": "intro",
-      "kind": "{{$.class_a}},{{$.u_time}}##\\s.*",
-      "lastChapter": "v_u_chapter",
-      "name": "$.v_book"
-    },
-    "ruleSearch": {
-      "author": "penname",
-      "bookList": "$.body.list",
-      "bookUrl": "https://app.kujiang.com/v1/book/get_book_infos?from=search&subsite=m&book={{$.book}}",
-      "coverUrl": "img_url",
-      "intro": "intro",
-      "kind": "{{$.class_a}},{{java.timeFormat(java.getString('$.u_time')*1000)}}##\\s.*",
-      "lastChapter": "v_u_chapter",
-      "name": "v_book",
-      "wordCount": "public_size"
-    },
-    "ruleToc": {
-      "chapterList": "$.body.catalog[0].chapters",
-      "chapterName": "v_chapter",
-      "chapterUrl": "<js>\npost={\n\"headers\":{\"platform\":\"android\",\"version\":\"3.9.17\"}\n}\nurl=\"https://app.kujiang.com/v1/book/read?book=\"+java.get(\"bid\")+\"&chapter=\"+{{$.chapter}}+\",\"+JSON.stringify(post)\n</js>",
-      "isVip": "isvip",
-      "nextTocUrl": "",
-      "updateTime": "{{$.size}}字"
-    },
-    "searchUrl": "https://app.kujiang.com/v1/book/search202107?keyword={{key}}",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "// Error: timeout\n\n[自动检测] 含JS加密规则，交由App解析 | gone小改",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "寒武纪年（优）",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.hanwujinian.com",
-    "bookUrlPattern": "https://www.hanwujinian.com/riku/minibook/articleinfo.php?network=wifi&bookid=.*&uid=3007628",
-    "concurrentRate": "",
-    "customOrder": 2316,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "[\n{\"title\":\"全部小说\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"幻想百合\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"511\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"511\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"511\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"511\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"现代百合\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"521\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"521\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"521\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"521\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"古代百合\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"531\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"531\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"531\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"531\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"穿越重生\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"10,30,49,111,611,7,27,46,125,625,133,633\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"10,30,49,111,611,7,27,46,125,625,133,633\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"10,30,49,111,611,7,27,46,125,625,133,633\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"10,30,49,111,611,7,27,46,125,625,133,633\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"异世幻想\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"13,33,52,14,34,53,112,612,137,637,9,29,48,15,35,54,116,616,114,614\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"13,33,52,14,34,53,112,612,137,637,9,29,48,15,35,54,116,616,114,614\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"13,33,52,14,34,53,112,612,137,637,9,29,48,15,35,54,116,616,114,614\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"13,33,52,14,34,53,112,612,137,637,9,29,48,15,35,54,116,616,114,614\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"灵异探险\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"5,25,56,11,31,50,113,613,115,615\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"5,25,56,11,31,50,113,613,115,615\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"5,25,56,11,31,50,113,613,115,615\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"5,25,56,11,31,50,113,613,115,615\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"现代都市\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"2,22,41,121,621,3,23,42,122,622\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"2,22,41,121,621,3,23,42,122,622\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"2,22,41,121,621,3,23,42,122,622\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"2,22,41,121,621,3,23,42,122,622\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"青春校园\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"1,21,40,123,623\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"1,21,40,123,623\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"1,21,40,123,623\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"1,21,40,123,623\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"电竞网游\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"6,26,57,124,624\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"6,26,57,124,624\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"6,26,57,124,624\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"6,26,57,124,624\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"悬疑推理\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"4,24,55,126,626,136,636\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"4,24,55,126,626,136,636\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"4,24,55,126,626,136,636\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"4,24,55,126,626,136,636\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"国民情缘\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"12,32,51,127,627\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"12,32,51,127,627\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"12,32,51,127,627\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"12,32,51,127,627\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"宫廷朝堂\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"16,36,43,131,631\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"16,36,43,131,631\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"16,36,43,131,631\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"16,36,43,131,631\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"古代架空\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"18,38,45,134,634,132,632\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"18,38,45,134,634,132,632\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"18,38,45,134,634,132,632\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"18,38,45,134,634,132,632\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"武侠仙侠\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"8,28,47,17,37,44,135,635\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"连载\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"8,28,47,17,37,44,135,635\\\",\\\"size\\\":0,\\\"fullflag\\\":1,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"完本\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"8,28,47,17,37,44,135,635\\\",\\\"size\\\":0,\\\"fullflag\\\":2,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":2,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}},\n{\"title\":\"更新\",\"url\":\"https://wap.hanwujinian.com/api.php/api/home_app/libraryBookList,{'method':'POST','body':'{\\\"offset\\\":{{(page-1)*10}},\\\"limit\\\":10,\\\"sortid\\\":\\\"8,28,47,17,37,44,135,635\\\",\\\"size\\\":0,\\\"fullflag\\\":0,\\\"rgroupid\\\":\\\"\\\",\\\"order\\\":1,\\\"isapp\\\":0}'}\",\"style\":{\"layout_flexBasisPercent\":0.2}}\n]",
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1798028937646,
-    "loginCheckJs": "",
-    "loginUi": "",
-    "loginUrl": "https://www.hanwujinian.com/login.php?",
-    "respondTime": 207408,
-    "ruleBookInfo": {
-      "author": "$.author",
-      "coverUrl": "$.image@put:{a:$.articleid}",
-      "intro": "&nbsp;最近更新：{{$.pubtime&&$.intro}}",
-      "lastChapter": "$.lastchapter",
-      "name": "$.articlename",
-      "tocUrl": "https://www.hanwujinian.com/riku/minibook/bookmenupage.php?network=wifi&aid={$.articleid}&order=1&offset=0&limit=1000&uid=3007628&app=&system=Android&showOpen=1",
-      "wordCount": "$.presize"
-    },
-    "ruleContent": {
-      "content": "$.data.content",
-      "imageStyle": "0"
-    },
-    "ruleExplore": {
-      "author": "$.author",
-      "bookList": "$.data.list",
-      "bookUrl": "https://www.hanwujinian.com/riku/minibook/articleinfo.php?network=wifi&bookid={$.bookid}&uid=3007628",
-      "coverUrl": "$.image",
-      "intro": "$.intro",
-      "kind": "$.rgroupName&&$.label",
-      "name": "$.bookname"
-    },
-    "ruleSearch": {
-      "author": "$.author",
-      "bookList": "$.data.book",
-      "bookUrl": "https://www.hanwujinian.com/riku/minibook/articleinfo.php?network=wifi&bookid={$.bookid}&uid=3007628",
-      "checkKeyWord": "",
-      "coverUrl": "$.pic",
-      "intro": "$.intro",
-      "kind": "$.rgroupName&&$.label",
-      "name": "$.bookname"
-    },
-    "ruleToc": {
-      "chapterList": "$.data[*]",
-      "chapterName": "$.chaptername",
-      "chapterUrl": "https://www.hanwujinian.com/riku/minibook/read.php?network=wifi&aid=@get:{a}&cid={{$.chapterid}}&uid=3007628&token=d990d45f1cf17b468cc165da9762db4c&app=&system=Android&showOpen=1\n@js:\n\"{{$.chaptertype}}\"==\"1\"?\"\":result",
-      "isVip": "$.isvip",
-      "isVolume": "<js>\n\"{{$.chaptertype}}\"==\"1\"?true:false\n</js>",
-      "updateTime": "$.time\n@js:\n\"{{$.chaptertype}}\"==\"1\"?\"\":result"
-    },
-    "searchUrl": "https://api.hanwujinian.net/api.php/api/search_app/searchResult,{\n  \"body\": \"search={{key}}&uid=0&offset=40&limit=20&type=0\",\n  \"method\": \"POST\"\n}",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "// Error: stream was reset: INTERNAL_ERROR\n\n[自动检测] 含JS规则，交由App解析 | 预加载设0\n不能缓存\n如果正文不正常，并发调高点",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: org.mozilla.javascript.EvaluatorException: unterminated string literal (<Unknown source>#6) in <Unknown source> at line number 6\n\n[自动检测] 含JS规则，交由App解析 | 预加载设0\n不能缓存\n如果正文不正常，并发调高点",
+    "bookSourceGroup": "1,js失效",
     "bookSourceName": "程序员书吧",
     "bookSourceType": 0,
     "bookSourceUrl": "https://1qxs.com",
@@ -232,11 +12,11 @@
     "enabledExplore": true,
     "exploreUrl": "@js:\nvar result = [];\nvar push = (title, url, size) => result.push({\n    \"title\": title,\n    \"url\": url,\n    \"style\": {\n        \"layout_flexGrow\": 1,\n        \"layout_flexBasisPercent\": size\n    }\n});\nvar sourceUrl = getHost();\nvar rankUrl = sourceUrl + \"/rank.html\";\nvar rank = java.ajax(rankUrl);\nvar rankList = org.jsoup.Jsoup.parse(rank).select(\".menu .rank:nth-child(1) a\");\nvar rankList1 = org.jsoup.Jsoup.parse(rank).select(\".menu .rank:nth-child(2) a\");\n\nvar typeUrl = sourceUrl + \"/store/0_0_0_0_0_1.html\";\nvar type = java.ajax(typeUrl);\nvar typeList = org.jsoup.Jsoup.parse(type).select(\".menu div:nth-child(2) .item a\");\n\nvar typeUrl1 = sourceUrl + \"/store/1_0_0_0_0_1.html\";\nvar type1 = java.ajax(typeUrl1);\nvar typeList1 = org.jsoup.Jsoup.parse(type1).select(\".menu div:nth-child(2) .item a\");\n\nvar size = 0.4;\nvar typeSize = 0.25;\nvar spaceLength = 0;\n\nvar prefix = sourceUrl;\n\npush(\"⁯男频\", null, 1);\npush(\"排行榜\", null, 1);\nfor (var i in rankList) {\n    var title = rankList[i].text();\n    var url = `{{getHost()}}`+`/rank_1_0_{{page}}.html`;\n    if (i > 0) {\n        url = `{{getHost()}}` + String(rankList[i].attr(\"href\")).replace(/(.*_)\\d+(.html)$/, `$1{{page}}$2`);\n    }\n    title = String(title).replace(/\\s/g, \"\");\n    push(title, url, size);\n}\nspaceLength = rankList.length % 2;\nfor (i = 0; i < spaceLength; i++) {\n    push(\"——\", null, size);\n}\npush(\"分类\", null, 1);\nfor (var i in typeList) {\n    var title = typeList[i].text();\n    var url = `{{getHost()}}/store/0_0_0_0_0_{{page}}.html`;\n    if (i > 0) {\n        url = `{{getHost()}}` + String(typeList[i].attr(\"href\")).replace(/(.*_)\\d+(.html)$/, `$1{{page}}$2`);\n    }\n    title = String(title).replace(/\\s/g, \"\");\n    push(title, url, typeSize);\n}\nspaceLength = typeList.length % 3 > 0 ? 3 - typeList.length % 3 : 0;\nfor (i = 0; i < spaceLength; i++) {\n    push(\"——\", null, typeSize);\n}\npush(\"————————————————————\", null, 1);\npush(\"女频\", null, 1);\npush(\"排行榜\", null, 1);\nfor (var i in rankList1) {\n    var title = rankList1[i].text();\n    var url = `{{getHost()}}` + String(rankList1[i].attr(\"href\")).replace(/(.*_)\\d+(.html)$/, `$1{{page}}$2`);\n    title = String(title).replace(/\\s/g, \"\");\n    push(title, url, size);\n}\nspaceLength = rankList1.length % 2;\nfor (i = 0; i < spaceLength; i++) {\n    push(\"——\", null, size);\n}\npush(\"分类\", null, 1);\nfor (var i in typeList1) {\n    var title = typeList1[i].text();\n    var url = `{{getHost()}}/store/1_0_0_0_0_{{page}}.html`;\n    if (i > 0) {\n        url = `{{getHost()}}` + String(typeList1[i].attr(\"href\")).replace(/(.*_)\\d+(.html)$/, `$1{{page}}$2`);\n    }\n    title = String(title).replace(/\\s/g, \"\");\n    push(title, url, typeSize);\n}\nspaceLength = typeList1.length % 3 > 0 ? 3 - typeList1.length % 3 : 0;\nfor (i = 0; i < spaceLength; i++) {\n    push(\"——\", null, typeSize);\n}\n\nJSON.stringify(result);",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "jsLib": "const hosts = [\n    \"https://www.qbmfxs.com\",\n    \"https://www.1qxs.com\",\n    \"https://www.2vdu.com\",\n    \"https://www.0xs.net\",\n    \"https://www.goboo.cc\"\n];\n\nfunction testHost()\n{\n\tconst { source } = this;\n\tlet v = source.getVariable();\n\tif((!v.match(/\\d+/)) || v < 0 || v >= hosts.length)\n\t{\n\t\tsource.setVariable(0);\n\t}\n}\n\nfunction getHost()\n{\n\tconst { source } = this;\n\tlet v = source.getVariable();\n\tlet index = 0;\n\tif((!v.match(/\\d+/)) || v < 0 || v >= hosts.length)\n\t{\n\t\tsource.setVariable(index);\n\t}\n\telse\n\t{\n\t\tindex = v;\n\t}\n\treturn hosts[index];\n}",
+    "jsLib": "const hosts = [\n    \"https://www.qbmfxs.com\",\n    \"https://www.1qxs.com\",\n    \"https://www.2vdu.com\",\n    \"https://www.0xs.net\",\n    \"https://www.goboo.cc\\\"];\n\nfunction testHost()\n{\n\tconst { source } = this;\n\tlet v = source.getVariable();\n\tif((!v.match(/\\d+/)) || v < 0 || v >= hosts.length)\n\t{\n\t\tsource.setVariable(0);\n\t}\n}\n\nfunction getHost()\n{\n\tconst { source } = this;\n\tlet v = source.getVariable();\n\tlet index = 0;\n\tif((!v.match(/\\d+/)) || v < 0 || v >= hosts.length)\n\t{\n\t\tsource.setVariable(index);\n\t}\n\telse\n\t{\n\t\tindex = v;\n\t}\n\treturn hosts[index];\n}",
     "lastUpdateTime": 1798029033702,
     "loginUi": "[\n  {\n  \t\"name\":\"全本免费小说\",\n  \t\"type\":\"button\",\n  \t\"action\":\"setHost(0)\",\n  \t\"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 1\n        }\n  },\n  {\n  \t\"name\":\"一七小说\",\"type\":\"button\",\n  \t\"action\":\"setHost(1)\",\n  \t\"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 0.4\n        }\n  },\n  {\n  \t\"name\":\"爱微阅读\",\"type\":\"button\",\n  \t\"action\":\"setHost(2)\",\n  \t\"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 0.4\n        }\n  },\n  {\n  \t\"name\":\"零点小说\",\"type\":\"button\",\n  \t\"action\":\"setHost(3)\",\n  \t\"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 0.4\n        }\n  },\n  {\n  \t\"name\":\"Goboo\",\"type\":\"button\",\n  \t\"action\":\"setHost(4)\",\n  \t\"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 0.4\n        }\n  }\n]",
     "loginUrl": "function setHost(index)\n{\n\t\tsource.setVariable(index);\n\t\tjava.longToast(\"\\n\"+\"设置域名：\"+hosts[index]);\n}",
-    "respondTime": 182825,
+    "respondTime": 180085,
     "ruleBookInfo": {
       "author": "[property=\"og:novel:author\"]@content",
       "coverUrl": "[property=\"og:image\"]@content",
@@ -270,8 +50,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: length=0; index=-1\n\n[自动检测] 含JS规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: org.mozilla.javascript.EvaluatorException: unterminated string literal (<Unknown source>#14) in <Unknown source> at line number 14\n\n[自动检测] 含JS规则，交由App解析 |",
+    "bookSourceGroup": "1,js失效",
     "bookSourceName": "🎃连城读书🎃",
     "bookSourceType": 0,
     "bookSourceUrl": "https://lcread.com",
@@ -279,13 +59,13 @@
     "enabled": true,
     "enabledCookieJar": false,
     "enabledExplore": true,
-    "exploreUrl": "@js:\nvip = cache.get(\"lcread\") == 0 ? \"0\" : \"10\"\nconst categoryMap1 = {\n  \"玄幻\": 17,\n  \"同人\": 15,\n  \"短篇\": 22,\n  \"都市\": 7,\n  \"灵异\": 9,\n  \"奇幻\": 18,\n  \"青春\": 4,\n  \"武侠\": 5,\n  \"仙侠\": 6,\n  \"历史\": 12,\n  \"科幻\": 10,\n  \"现实\": 19,\n  \"悬疑\": 11,\n  \"游戏\": 14,\n  \"军事\": 8,\n  \"明月\":0\n};\nconst categoryMap2 = {\n  \"幻言\": 1,\n  \"青春\": 4,\n  \"古言\": 3,\n  \"现言\": 2,\n  \"短篇\": 22,\n  \"同人\": 15,\n  \"武侠\": 5,\n  \"玄幻\": 17,\n  \"灵异\": 9,\n  \"仙侠\": 6,\n  \"悬疑\": 11,\n  \"游戏\": 14\n};\nconst categoryMap3 = {\n  \"幻耽\": 24,\n  \"现耽\": 25,\n  \"古耽\": 26,\n  \"青春\": 4,\n  \"同人\": 15,\n  \"短篇\": 22,\n  \"奇幻\": 18,\n  \"仙侠\": 6,\n  \"灵异\": 9,\n  \"百合\": 20,\n  \"游戏\": 14,\n  \"悬疑\": 11\n};\nlet push = (list, title, url, type) => list.push({\n    title: title,\n    url: url,\n    style: {\n        layout_flexBasisPercent: type\n    }\n});\nlet group = new Array;\npush(group, \"▱▱▱▱　男生　▱▱▱▱\", null, 1)\nfor (let key in categoryMap1) {\n  let extraParams = {\n  \"prefer\": \"10\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap1[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\"\n}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\npush(group, \"▱▱▱▱　女生　▱▱▱▱\", null, 1)\nfor (let key in categoryMap2) {\n  let extraParams = {\n  \"prefer\": \"20\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap2[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\"\n}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\npush(group, \"▱▱▱▱　耽美　▱▱▱▱\", null, 1)\nfor (let key in categoryMap3) {\n  let extraParams = {\n  \"prefer\": \"50\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap3[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\"\n}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\nJSON.stringify(group)",
+    "exploreUrl": "@js:\nvip = cache.get(\"lcread\") == 0 ? \"0\\\": \"10\\\"const categoryMap1 = {\n  \"玄幻\": 17,\n  \"同人\": 15,\n  \"短篇\": 22,\n  \"都市\": 7,\n  \"灵异\": 9,\n  \"奇幻\": 18,\n  \"青春\": 4,\n  \"武侠\": 5,\n  \"仙侠\": 6,\n  \"历史\": 12,\n  \"科幻\": 10,\n  \"现实\": 19,\n  \"悬疑\": 11,\n  \"游戏\": 14,\n  \"军事\": 8,\n  \"明月\":0\n};\nconst categoryMap2 = {\n  \"幻言\": 1,\n  \"青春\": 4,\n  \"古言\": 3,\n  \"现言\": 2,\n  \"短篇\": 22,\n  \"同人\": 15,\n  \"武侠\": 5,\n  \"玄幻\": 17,\n  \"灵异\": 9,\n  \"仙侠\": 6,\n  \"悬疑\": 11,\n  \"游戏\": 14\n};\nconst categoryMap3 = {\n  \"幻耽\": 24,\n  \"现耽\": 25,\n  \"古耽\": 26,\n  \"青春\": 4,\n  \"同人\": 15,\n  \"短篇\": 22,\n  \"奇幻\": 18,\n  \"仙侠\": 6,\n  \"灵异\": 9,\n  \"百合\": 20,\n  \"游戏\": 14,\n  \"悬疑\": 11\n};\nlet push = (list, title, url, type) => list.push({\n    title: title,\n    url: url,\n    style: {\n        layout_flexBasisPercent: type\n    }\n});\nlet group = new Array;\npush(group, \"▱▱▱▱　男生　▱▱▱▱\", null, 1)\nfor (let key in categoryMap1) {\n  let extraParams = {\n  \"prefer\": \"10\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap1[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\\\"}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\npush(group, \"▱▱▱▱　女生　▱▱▱▱\", null, 1)\nfor (let key in categoryMap2) {\n  let extraParams = {\n  \"prefer\": \"20\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap2[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\\\"}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\npush(group, \"▱▱▱▱　耽美　▱▱▱▱\", null, 1)\nfor (let key in categoryMap3) {\n  let extraParams = {\n  \"prefer\": \"50\",\n  \"uID\": \"0\",\n  \"bt\": categoryMap3[key],\n  \"vip\": vip,\n  \"state\": \"0\",\n  \"rank\": \"0\",\n  \"pn\": \"0\\\"}\nlet u = bookRequest(\"list/commbooks\", null, extraParams)\n push(group, key, u, 0.21)\n}\nJSON.stringify(group)",
     "header": "{\"Referer\":\"https://my.lc1001.com/\"}",
-    "jsLib": "function generateRequest(path, signParams, bodyParams, baseUrl, secretKey) {\n  const { java } = this;\n  baseUrl = baseUrl || \"http://a.lc1001.com\";\n  secretKey = secretKey || \"XKrqBSeeEwgDy2pT\";\n  bodyParams = bodyParams || {};\n  \n  var timestamp = Date.now().toString();\n  signParams.timestamp = timestamp;\n  signParams.consumerKey = \"LCREAD_ANDROID\";\n  \n  var keys = Object.keys(signParams).sort();\n  var queryString = \"\";\n  for (var i = 0; i < keys.length; i++) {\n    queryString += keys[i] + \"%3D\" + signParams[keys[i]];\n  }\n  \n  var signData = \"GET\" + encodeURIComponent(baseUrl + path) + queryString + secretKey;\n  var sign = java.md5Encode(signData);\n  \n  var allParams = {};\n  \n  for (var key in signParams) {\n    if (signParams.hasOwnProperty(key)) {\n      allParams[key] = signParams[key];\n    }\n  }\n  \n  allParams.sign = sign;\n  \n  for (var key in bodyParams) {\n    if (bodyParams.hasOwnProperty(key)) {\n      allParams[key] = bodyParams[key];\n    }\n  }\n  \n  var body = \"\";\n  for (var key in allParams) {\n    if (allParams.hasOwnProperty(key)) {\n      if (body) body += \"&\";\n      body += key + \"=\" + allParams[key];\n    }\n  }\n  \n  return baseUrl + path + \",{\\n  \\\"body\\\": \\\"\" + body + \"\\\",\\n  \\\"method\\\": \\\"POST\\\"\\n}\";\n}\n\nfunction bookRequest(apiPath, bid, extraParams, bodyParams, uid) {\n  extraParams = extraParams || {};\n  bodyParams = bodyParams || {};\n  uid = uid || \"0\";\n  \n  var signParams = {\n    uID: uid,\n  };\n  if (/^info|^book/.test(apiPath)) {\n  \tsignParams.bID = bid\n  }\n  \n  for (var key in extraParams) {\n    if (extraParams.hasOwnProperty(key)) {\n      signParams[key] = extraParams[key];\n    }\n  }\n  \n  return this.generateRequest(\"/app/\" + apiPath, signParams, bodyParams);\n}",
+    "jsLib": "function generateRequest(path, signParams, bodyParams, baseUrl, secretKey) {\n  const { java } = this;\n  baseUrl = baseUrl || \"http://a.lc1001.com\";\n  secretKey = secretKey || \"XKrqBSeeEwgDy2pT\";\n  bodyParams = bodyParams || {};\n  \n  var timestamp = Date.now().toString();\n  signParams.timestamp = timestamp;\n  signParams.consumerKey = \"LCREAD_ANDROID\";\n  \n  var keys = Object.keys(signParams).sort();\n  var queryString = \"\";\n  for (var i = 0; i < keys.length; i++) {\n    queryString += keys[i] + \"%3D\\\"+ signParams[keys[i]];\n  }\n  \n  var signData = \"GET\\\"+ encodeURIComponent(baseUrl + path) + queryString + secretKey;\n  var sign = java.md5Encode(signData);\n  \n  var allParams = {};\n  \n  for (var key in signParams) {\n    if (signParams.hasOwnProperty(key)) {\n      allParams[key] = signParams[key];\n    }\n  }\n  \n  allParams.sign = sign;\n  \n  for (var key in bodyParams) {\n    if (bodyParams.hasOwnProperty(key)) {\n      allParams[key] = bodyParams[key];\n    }\n  }\n  \n  var body = \"\";\n  for (var key in allParams) {\n    if (allParams.hasOwnProperty(key)) {\n      if (body) body += \"&\";\n      body += key + \"=\\\"+ allParams[key];\n    }\n  }\n  \n  return baseUrl + path + \",{\\n  \\\"body\\\": \\\"\\\"+ body + \"\\\",\\n  \\\"method\\\": \\\"POST\\\"\\n}\";\n}\n\nfunction bookRequest(apiPath, bid, extraParams, bodyParams, uid) {\n  extraParams = extraParams || {};\n  bodyParams = bodyParams || {};\n  uid = uid || \"0\";\n  \n  var signParams = {\n    uID: uid,\n  };\n  if (/^info|^book/.test(apiPath)) {\n  \tsignParams.bID = bid\n  }\n  \n  for (var key in extraParams) {\n    if (extraParams.hasOwnProperty(key)) {\n      signParams[key] = extraParams[key];\n    }\n  }\n  \n  return this.generateRequest(\"/app/\\\"+ apiPath, signParams, bodyParams);\n}",
     "lastUpdateTime": 1798029048408,
-    "loginUi": "\n[\n    {\n        name: \"账号\",\n        type: \"text\"\n    },\n    {\n        name: \"密码\",\n        type: \"password\"\n    },\n    {\n        name: \"切换发现类型\",\n        type: \"button\",\n        action: \"set()\"\n    }\n]",
-    "loginUrl": "function login() {\n  const loginInfo = source.getLoginInfoMap();\n  const username = loginInfo.get(\"账号\");\n  const password = loginInfo.get(\"密码\");\n  const timestamp = Date.now().toString();\n  const aid = String(Packages.java.util.UUID.randomUUID())\n    .replace(/-/g, \"\")\n    .slice(0, 16);\n\n  try {\n    java.toast(\"正在登录...请稍候\");\n    const consumerKey = \"LCREAD_ANDROID\";\n    const url = \"http://a.lc1001.com/app/sso/pwdMdLogOn\";\n    const method = \"GET\";\n    const secret = \"XKrqBSeeEwgDy2pT\";\n    const md5Pwd = java.md5Encode(password).toLowerCase();\n    const plain = `consumerKey=${consumerKey}` + `mdPwd=${md5Pwd}` + `pcd=${username}` + `timestamp=${timestamp}`;\n    const sign = java.md5Encode(method + encodeURIComponent(url + plain) + secret).toLowerCase();\n    const loginUrl = `${url}?consumerKey=${consumerKey}&timestamp=${timestamp}&sign=${sign}&pcd=${username}&mdPwd=${md5Pwd}&mType=XIAOMI-23049RAD8C&PACKINGCHANNEL=WANDOUJIA&imei=${aid}&androidID=${aid}`;\n    java.log(loginUrl)\n    const response = java.get(loginUrl, {});\n    const responseBody = java.log(response.body());\n\n    if (responseBody.includes(\"UNAME\")) {\n      java.log(\"登录成功\");\n      source.setVariable(responseBody);\n      java.toast(\"✅登录成功\");\n    } else {\n      java.log(\"❌登录失败，服务器返回: \" + responseBody);\n    }\n  } catch (error) {\n    java.log(\"❌登录失败: \" + error.message);\n  }\n}\n\nfunction set() {\n  free = cache.get(\"lcread\")\n  if (free == 0) {\n    cache.put(\"lcread\", \"1\")\n  } else {\n    cache.put(\"lcread\", \"0\")\n  }\n  msg = cache.get(\"lcread\") == 0 ? \"全部\" : \"免费\"\n  java.toast(\"切换成功！\\n当前发现类型：\" + msg)\n}",
-    "respondTime": 183216,
+    "loginUi": "[\n    {\n        name: \"账号\",\n        type: \"text\\\"},\n    {\n        name: \"密码\",\n        type: \"password\\\"},\n    {\n        name: \"切换发现类型\",\n        type: \"button\",\n        action: \"set()\\\"}\n]",
+    "loginUrl": "function login() {\n  const loginInfo = source.getLoginInfoMap();\n  const username = loginInfo.get(\"账号\");\n  const password = loginInfo.get(\"密码\");\n  const timestamp = Date.now().toString();\n  const aid = String(Packages.java.util.UUID.randomUUID())\n    .replace(/-/g, \"\")\n    .slice(0, 16);\n\n  try {\n    java.toast(\"正在登录...请稍候\");\n    const consumerKey = \"LCREAD_ANDROID\";\n    const url = \"http://a.lc1001.com/app/sso/pwdMdLogOn\";\n    const method = \"GET\";\n    const secret = \"XKrqBSeeEwgDy2pT\";\n    const md5Pwd = java.md5Encode(password).toLowerCase();\n    const plain = `consumerKey=${consumerKey}` + `mdPwd=${md5Pwd}` + `pcd=${username}` + `timestamp=${timestamp}`;\n    const sign = java.md5Encode(method + encodeURIComponent(url + plain) + secret).toLowerCase();\n    const loginUrl = `${url}?consumerKey=${consumerKey}&timestamp=${timestamp}&sign=${sign}&pcd=${username}&mdPwd=${md5Pwd}&mType=XIAOMI-23049RAD8C&PACKINGCHANNEL=WANDOUJIA&imei=${aid}&androidID=${aid}`;\n    java.log(loginUrl)\n    const response = java.get(loginUrl, {});\n    const responseBody = java.log(response.body());\n\n    if (responseBody.includes(\"UNAME\")) {\n      java.log(\"登录成功\");\n      source.setVariable(responseBody);\n      java.toast(\"✅登录成功\");\n    } else {\n      java.log(\"❌登录失败，服务器返回: \\\"+ responseBody);\n    }\n  } catch (error) {\n    java.log(\"❌登录失败: \\\"+ error.message);\n  }\n}\n\nfunction set() {\n  free = cache.get(\"lcread\")\n  if (free == 0) {\n    cache.put(\"lcread\", \"1\")\n  } else {\n    cache.put(\"lcread\", \"0\")\n  }\n  msg = cache.get(\"lcread\") == 0 ? \"全部\\\": \"免费\\\"java.toast(\"切换成功！\\n当前发现类型：\\\"+ msg)\n}",
+    "respondTime": 180069,
     "ruleBookInfo": {
       "author": "ANAME",
       "coverUrl": "COVERURL",
@@ -320,7 +100,7 @@
       "name": ".txt_120_t2@text"
     },
     "ruleToc": {
-      "chapterList": "@js:\nlet cdata = java.hexDecodeToString(result).split(\"-\")\nresult = java.ajax(bookRequest(cdata[0], cdata[1],JSON.parse(cdata[2])))\ndata = JSON.parse(result).DATA.BOOKCATA;\nbid = java.get(\"bid\");\ntry {\n  uid = JSON.parse(source.getVariable()).DATA.UID;\n  token = JSON.parse(source.getVariable()).DATA.TOKEN;\n} catch(e) {\n  var uid, token\n}\n\ndata.reduce(function(arr, item) {\n  arr.push({\"text\": item.VNAME, \"isvo\": true});\n  \n  item.CHAPTERS.forEach(function(x) {\n    cid = x.CID;\n    var apiPath = x.ISVC == 0 ? \"book/pubchapter\" : \"book/vipchapter\";\n    var extraParams = {cID: cid};\n    var bodyParams = {};\n    \n    var u = \"data:;base64,\"+java.base64Encode([apiPath, bid, JSON.stringify(extraParams), JSON.stringify(bodyParams), uid].join(\"-\")) + ',{\"type\":\"LCReadc\"}';\n    arr.push({\"text\": x.CNAME, \"href\": u, \"isvi\": x.ISVC});\n  });\n  \n  return arr;\n}, []);",
+      "chapterList": "@js:\nlet cdata = java.base64DecodeToString(result).split(\"-\")\nresult = java.ajax(bookRequest(cdata[0], cdata[1],JSON.parse(cdata[2])))\ndata = JSON.parse(result).DATA.BOOKCATA;\nbid = java.get(\"bid\");\ntry {\n  uid = JSON.parse(source.getVariable()).DATA.UID;\n  token = JSON.parse(source.getVariable()).DATA.TOKEN;\n} catch(e) {\n  var uid, token\n}\n\ndata.reduce(function(arr, item) {\n  arr.push({\"text\": item.VNAME, \"isvo\": true});\n  \n  item.CHAPTERS.forEach(function(x) {\n    cid = x.CID;\n    var apiPath = x.ISVC == 0 ? \"book/pubchapter\\\": \"book/vipchapter\";\n    var extraParams = {cID: cid};\n    var bodyParams = {};\n    \n    var u = \"data:;base64,\"+java.base64Encode([apiPath, bid, JSON.stringify(extraParams), JSON.stringify(bodyParams), uid].join(\"-\")) + ',{\"type\":\"LCReadc\"}';\n    arr.push({\"text\": x.CNAME, \"href\": u, \"isvi\": x.ISVC});\n  });\n  \n  return arr;\n}, []);",
       "chapterName": "text",
       "chapterUrl": "href",
       "isVip": "isvi",
@@ -330,8 +110,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Read error: ssl=0xb4000073096fc988: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb400007309679788:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: Unable to resolve host \"m.juzixs.com\": No address associated with hostname",
+    "bookSourceGroup": "1,搜索失效,网站失效",
     "bookSourceName": "文学迷",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.juzixs.vip/",
@@ -344,14 +124,14 @@
     "header": "{  \"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.104 Safari/537.36\"}",
     "lastUpdateTime": 1798029076059,
     "loginUrl": "https://m.juzixs.vip/search.php",
-    "respondTime": 203953,
+    "respondTime": 188965,
     "ruleBookInfo": {
       "author": "[property=og:novel:author]@content",
       "coverUrl": "[property=og:image]@content",
       "init": "",
       "intro": "[property=og:description]@content",
       "kind": "[property=og:novel:update_time]@content&&\n[property=og:novel:category]@content&&\n[property=og:novel:status]@content",
-      "lastChapter": "[property=og:novel:latest_chapter_name]@content##免费章节 |正文卷 |正文 |VIP章节 ",
+      "lastChapter": "[property=og:novel:latest_chapter_name]@content##免费章节 |正文卷 |正文 |VIP章节",
       "name": "[property=og:novel:book_name]@content##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节|小说|笔趣阁"
     },
     "ruleContent": {
@@ -376,7 +156,7 @@
       "coverUrl": "img@src",
       "intro": "class.intro_line@textNodes",
       "kind": "",
-      "lastChapter": "class.update@tag.a@text##免费章节 |正文卷 |正文 |VIP章节 ",
+      "lastChapter": "class.update@tag.a@text##免费章节 |正文卷 |正文 |VIP章节",
       "name": "tag.h4@tag.a@a@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节|小说|笔趣阁",
       "wordCount": ""
     },
@@ -389,47 +169,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Expected URL scheme 'http' or 'https' but was 'com.script.ScriptException'\n\n[自动检测] 详情链接含JS，交由App解析 | 秀人写真",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "🔞📷媚色MM",
-    "bookSourceType": 2,
-    "bookSourceUrl": "https://mmrgb.com/",
-    "concurrentRate": "1000",
-    "customOrder": 2823,
-    "enabled": true,
-    "enabledCookieJar": true,
-    "enabledExplore": true,
-    "exploreUrl": "@js:\nconst list = [];\nconst push = (title, url, size) => list.push({\n  title: title,\n  url: url,\n  style: {layout_flexBasisPercent: size}\n});\n\nconst xiuren = [[\"秀人网\",\"2\"],[\"美媛馆\",\"5\"],[\"波萝社\",\"7\"],[\"魅妍社\",\"4\"],[\"模范学院\",\"3\"],[\"优星馆\",\"9\"],[\"爱蜜社\",\"6\"],[\"嗲囡囡\",\"11\"],[\"顽味生活\",\"13\"],[\"蜜桃社\",\"10\"],[\"尤物馆\",\"8\"],[\"影私荟\",\"12\"],[\"星乐园\",\"14\"],[\"花の颜\",\"15\"],[\"薄荷叶\",\"17\"],[\"御女郎\",\"16\"],[\"糖果画报\",\"19\"],[\"尤蜜荟\",\"18\"],[\"模特联盟\",\"20\"],[\"猫萌榜\",\"21\"],[\"花漾show\",\"22\"],[\"星颜社\",\"23\"],[\"语画界\",\"24\"]];\nconst defaultTPL = \"/forum-$id-{{page}}.html\";\n\nconst orderMap = [[\"默认\"],[\"最新\",\"lastpost\"],[\"推荐\",\"heats\"],[\"月榜\",\"views\",\"2592000\"],[\"年榜\",\"views\",\"31536000\"],[\"总榜\",\"views\"]]\nconst orderTPL = \"/forum.php?mod=forumdisplay&fid=$id&filter=reply&orderby=$orderby&dateline=$dateline&page={{page}}\";\n\nconst chars = orderMap.map(x=>x[0]);\nlist.push({\n  \"title\": \"排序\",\n  \"type\": \"select\",\n  \"action\": \"java.refreshExplore()\",\n  \"chars\": chars,\n  \"default\": chars[0],\n  \"style\": {\"layout_flexBasisPercent\": 1}\n});\nconst order = String(infoMap.get(\"排序\") || \"默认\");\nconst orderItem = orderMap.find(x => x[0] == order);\nconst [ , orderby, dateline] = orderItem;\n\nxiuren.forEach(([title, id]) => {\n  let url = dateline ? orderTPL.replace(\"$dateline\", dateline).replace(\"$orderby\", orderby).replace(\"$id\", id) : orderby ? orderTPL.replace(\"&dateline=$dateline\", \"\").replace(\"$orderby\", orderby).replace(\"$id\", id) : defaultTPL.replace(\"$id\", id);\n  push(title, url, 0.29)\n})\n\ninfoMap.save();\nJSON.stringify(list)",
-    "header": "{  \"User-Agent\": \"Mozilla/5.0 (Linux; U; Android 9; zh-cn; MIX 2S Build/PKQ1.180729.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.127 Mobile Safari/537.36 XiaoMi/MiuiBrowser/16.7.35 swan-mibrowser\",  \"Referer\": \"https://mmrgb.com/\"}",
-    "lastUpdateTime": 1798029095831,
-    "loginCheckJs": "let url = result.url();\nlet body = result.body();\nif(body.contains(\"Just a moment...\")){\n  cookie.removeCookie(url);\n  result = java.startBrowserAwait(url, \"CF验证\")\n}\nresult",
-    "loginUrl": "/",
-    "respondTime": 180003,
-    "ruleBookInfo": {
-      "kind": "@js:\nlet els = java.getElements(\".ptg.mbm.mtn a\");\ncache.putMemory(\"mmrgb\", els.outerHtml());\nlet tags = String(book.kind || '').split(\",\");\nels.forEach(a => tags.push(''+a.text().trim()));\nArray.from(new Set(tags))",
-      "name": "table.0@td@text"
-    },
-    "ruleContent": {
-      "content": ".savephotop > img@zoomfile@js:\nresult.split(\"\\n\")\n.map(x => `<img src=\"${x}\">`)\n.join(\"\\n\")"
-    },
-    "ruleExplore": {
-      "author": "p@ownText##^.*?(?:No|Vol)\\.\\d+",
-      "bookList": ".cards > .card",
-      "bookUrl": "a@href",
-      "coverUrl": "[ui8-image]@ui8-image",
-      "kind": "@js:\nvar viewCount = result.selectFirst(\"i.fa-eye\");\nviewCount = viewCount != null ? viewCount.nextSibling().text().trim() : \"0\";\n\nvar starCount = result.selectFirst(\"i.fa-star\");\nstarCount = starCount != null ? starCount.nextSibling().text().trim() : \"0\";\n\nvar output = [\n    \"👁 \" + viewCount,\n    \"⭐ \" + starCount\n];\n\noutput;",
-      "name": "p@ownText##^[^\\[]+"
-    },
-    "ruleSearch": {},
-    "ruleToc": {
-      "chapterList": "table.0",
-      "chapterName": "text"
-    },
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "// Error: timeout\n\n[自动检测] 含JS加密规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: timeout\n\n[自动检测] 含JS加密规则，交由App解析 |",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "腐文阁🎃",
     "bookSourceType": 0,
     "bookSourceUrl": "https://m.fuwenge.com",
@@ -441,13 +182,13 @@
     "enabledCookieJar": false,
     "enabledExplore": true,
     "exploreScreen": "",
-    "exploreUrl": "                      🎖 总榜 🎖                      ::/top_{{page}}.html\n—————🍀全部🎀分类🍀—————\n校园言情::/class_visit_1/{{page}}.html\n都市言情::/class_visit_2/{{page}}.html\n古代言情::/class_visit_3/{{page}}.html\n罗曼史::/class_visit_4/{{page}}.html\n耽美::/class_visit_5/{{page}}.html\n百合::/class_visit_6/{{page}}.html\n同人::/class_visit_7/{{page}}.html\n奇幻玄幻::/class_visit_8/{{page}}.html\n网游竞技::/class_visit_9/{{page}}.html\n科幻异能::/class_visit_10/{{page}}.html\n恐怖灵异::/class_visit_11/{{page}}.html\n惊悚推理::/class_visit_12/{{page}}.html\n武侠仙侠::/class_visit_13/{{page}}.html\n历史军事::/class_visit_14/{{page}}.html\n穿越重生::/class_visit_15/{{page}}.html\n综合其它::/class_visit_16/{{page}}.html",
+    "exploreUrl": "🎖 总榜 🎖                      ::/top_{{page}}.html\n—————🍀全部🎀分类🍀—————\n校园言情::/class_visit_1/{{page}}.html\n都市言情::/class_visit_2/{{page}}.html\n古代言情::/class_visit_3/{{page}}.html\n罗曼史::/class_visit_4/{{page}}.html\n耽美::/class_visit_5/{{page}}.html\n百合::/class_visit_6/{{page}}.html\n同人::/class_visit_7/{{page}}.html\n奇幻玄幻::/class_visit_8/{{page}}.html\n网游竞技::/class_visit_9/{{page}}.html\n科幻异能::/class_visit_10/{{page}}.html\n恐怖灵异::/class_visit_11/{{page}}.html\n惊悚推理::/class_visit_12/{{page}}.html\n武侠仙侠::/class_visit_13/{{page}}.html\n历史军事::/class_visit_14/{{page}}.html\n穿越重生::/class_visit_15/{{page}}.html\n综合其它::/class_visit_16/{{page}}.html",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029268235,
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 240016,
+    "respondTime": 240058,
     "ruleBookInfo": {
       "author": "",
       "canReName": "",
@@ -504,22 +245,22 @@
   },
   {
     "bookSourceComment": "// Error: Expected to find an object with property ['data'] in path $ but found 'java.lang.String'. This is not a json object according to the JsonProvider: 'com.jayway.jsonpath.spi.json.JsonSmartJsonProvider'.\n\n[自动检测] 搜索/发现触发CF盾 | API",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceGroup": "1",
     "bookSourceName": "好看漫画",
     "bookSourceType": 2,
-    "bookSourceUrl": "https://www.9comic.cn",
+    "bookSourceUrl": "https://www.gcomic.net",
     "bookUrlPattern": "",
     "concurrentRate": "",
     "coverDecodeJs": "",
     "customOrder": 2995,
     "enabled": true,
-    "enabledCookieJar": false,
+    "enabledCookieJar": true,
     "enabledExplore": true,
     "exploreScreen": "",
     "exploreUrl": "",
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029285373,
-    "loginCheckJs": "",
+    "loginCheckJs": "if(result.body().contains(\"verify-form\")){cookie.removeCookie(result.url());result=java.startBrowserAwait(result.url(),\"过验证\");}result;",
     "loginUi": "",
     "loginUrl": "",
     "respondTime": 191898,
@@ -532,11 +273,11 @@
       "kind": "$.tag",
       "lastChapter": "$.lastchapter",
       "name": "$.title",
-      "tocUrl": "https://www.9comic.cn/comic22/book/listChapter?imei=aanid10d10df686793008&id={{$.id}}&p=1&n=10000",
+      "tocUrl": "https://www.gcomic.net/comic22/book/listChapter?imei=aanid10d10df686793008&id={{$.id}}&p=1&n=10000",
       "wordCount": ""
     },
     "ruleContent": {
-      "content": "@js:\nvar options = {\n\"headers\": {\"Referer\": baseUrl}\n}\njava.getStringList(\"$.data..url\").toArray().map\n(id=>'<img src=\"'+id+'\" >').join(\"\\n\")",
+      "content": "@js:\nvar options = {\n\"headers\": {\"Referer\": baseUrl}\n}\njava.getStringList(\"$.data..url\").toArray().map\n(id=>'<img src=\"'+id+'\\\">').join(\"\\n\")",
       "imageStyle": "",
       "nextContentUrl": "",
       "replaceRegex": "",
@@ -556,7 +297,7 @@
     "ruleSearch": {
       "author": "$.author",
       "bookList": "$..list[*]||$.data[*]",
-      "bookUrl": "https://www.9comic.cn/comic22/book/show?id={{$.id}}&imei=aanid10d10df686793008",
+      "bookUrl": "https://www.gcomic.net/comic22/book/show?id={{$.id}}&imei=aanid10d10df686793008",
       "coverUrl": "$.pic",
       "intro": "$.info",
       "kind": "$.tag",
@@ -567,19 +308,19 @@
     "ruleToc": {
       "chapterList": "$.data[*]",
       "chapterName": "$.name",
-      "chapterUrl": "https://www.9comic.cn/comic22/book/showChapter?id={{$.id}}&imei=aanid10d10df686793008",
+      "chapterUrl": "https://www.gcomic.net/comic22/book/showChapter?id={{$.id}}&imei=aanid10d10df686793008",
       "isVip": "",
       "isVolume": "",
       "nextTocUrl": "",
       "updateTime": "{{java.timeFormat(java.getString('$.createtime'))}}"
     },
-    "searchUrl": "https://www.9comic.cn/comic22/so/comic?keyword={{key}}&p=&ver=2.0",
+    "searchUrl": "https://www.gcomic.net/comic22/so/comic?keyword={{key}}&p={{page}}&ver=2.0",
     "variableComment": "",
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Read error: ssl=0xb4000070a1f4b848: Failure in SSL library, usually a protocol error\nerror:10000410:SSL routines:OPENSSL_internal:SSLV3_ALERT_HANDSHAKE_FAILURE (external/boringssl/src/ssl/tls_record.cc:594 0xb4000070d8052f48:0x00000001)\nerror:1000009a:SSL routines:OPENSSL_internal:HANDSHAKE_FAILURE_ON_CLIENT_HELLO (external/boringssl/src/ssl/handshake.cc:604 0x737fbbac60:0x00000000)\n\n[自动检测] 含JS规则，交由App解析 | //2024.12.13 ◎夜泽川◎",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: org.mozilla.javascript.EvaluatorException: unterminated string literal (<Unknown source>#7) in <Unknown source> at line number 7\n\n[自动检测] 含JS规则，交由App解析 | //2024.12.13 ◎夜泽川◎",
+    "bookSourceGroup": "1,js失效",
     "bookSourceName": "爱巴士",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.ibus233.com",
@@ -597,7 +338,7 @@
     "loginCheckJs": "",
     "loginUi": "",
     "loginUrl": "",
-    "respondTime": 185727,
+    "respondTime": 180051,
     "ruleBookInfo": {
       "author": ".auth@text",
       "canReName": "",
@@ -649,59 +390,13 @@
       "nextTocUrl": ".section-list@a@href##^##https:",
       "updateTime": ""
     },
-    "searchUrl": "<js>\nsckey = org.jsoup.Jsoup.parse(java.ajax(source.key + \"search\")).select(\".page-search\").attr(\"data-id\");\njava.log(sckey);\nbody = {\n  \"body\": `name=${key}&tags=&type=3&tt=&page_index=${page}&app=2&searchkey=${sckey}`,\n  \"headers\":{\"Referer\":source.key},\n  \"method\": \"POST\"\n}\nresult = source.key + \"api/search/list\" + \",\" + JSON.stringify(body);\nresult;\n</js>",
+    "searchUrl": "<js>\nsckey = org.jsoup.Jsoup.parse(java.ajax(source.key + \"search\")).select(\".page-search\").attr(\"data-id\");\njava.log(sckey);\nbody = {\n  \"body\": `name=${key}&tags=&type=3&tt=&page_index=${page}&app=2&searchkey=${sckey}`,\n  \"headers\":{\"Referer\":source.key},\n  \"method\": \"POST\\\"}\nresult = source.key + \"api/search/list\\\"+ \",\\\"+ JSON.stringify(body);\nresult;\n</js>",
     "variableComment": "",
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Expected URL scheme 'http' or 'https' but was 'com.script.ScriptException'\n\n[自动检测] 含JS加密规则，交由App解析 | //仅支持搜索合集准确全名\n//20250224by= =\nr=org.jsoup.Jsoup.parse(java.ajax(\"https://onehu.xyz/categories/\"))\na=r.select(\".category-item\")\nname=[];\nfor(i in a){\n\tname.push(a[i].attr(\"title\"));\n}\nJSON.stringify(name)",
-    "bookSourceGroup": "网页能打开（非VPN）",
-    "bookSourceName": "❤️我是盐神",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://onehu.xyz",
-    "customOrder": 3702,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "<js>\neval(String(source.bookSourceComment))\nfenl=[\n{\"title\": \"首页\",  \"url\": \"https://onehu.xyz<,/page/{{page}}/#board>\",  \"style\":{\"layout_flexGrow\": 0,  layout_flexBasisPercent: 0.45}},\n{\"title\": \"分类\",  \"url\": \"https://onehu.xyz/categories/\",  \"style\":{\"layout_flexGrow\": 0,  layout_flexBasisPercent: 0.45}}\n]\nb=name\nfor (i in b){\n\tx=String(b[i]);\nurl=\"https://onehu.xyz/categories/\"+x+\"/<,page/{{page}}/#board>\";\n fenl.push({title: x,url: url,style: {\n\t\tlayout_flexGrow: 1,\n\t\tlayout_flexBasisPercent: 0.5\t}})\n}\n\nJSON.stringify(fenl)\n</js>",
-    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
-    "lastUpdateTime": 1798029467789,
-    "respondTime": 183597,
-    "ruleBookInfo": {
-      "intro": "[property~=desc]@content",
-      "kind": "time@text",
-      "name": "[property$=title]@content",
-      "wordCount": ".mt-1@span.0@text##\\s字"
-    },
-    "ruleContent": {
-      "content": ".markdown-body@p@textNodes"
-    },
-    "ruleExplore": {
-      "author": ".category-chain-item@text",
-      "bookList": ".index-card||.list-group@a||.category-post-list@a",
-      "bookUrl": ".index-excerpt__noimg@href||href",
-      "intro": "div.0@text##{{book.name}}|{{book.author}}",
-      "kind": "time@text##\\r",
-      "name": "h1@a@text||.list-group-item-title@text||.list-group-item-action@title"
-    },
-    "ruleSearch": {
-      "bookList": ".list-group a",
-      "bookUrl": "href",
-      "checkKeyWord": "回答",
-      "intro": "href##\\/%",
-      "name": ".list-group-item-title@text"
-    },
-    "ruleToc": {
-      "chapterList": ".post-content||.markdown-body",
-      "chapterName": "h1@text||p.0@text",
-      "chapterUrl": "{baseUrl}"
-    },
-    "searchUrl": "https://onehu.xyz/categories/{{key}}",
-    "weight": 0
-  },
-  {
     "bookSourceComment": "// Error: stream was reset: PROTOCOL_ERROR\n\n[自动检测] 详情链接含JS，交由App解析 | //2024.12.30\n//搜索基本英语",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "萌图社◎辞晨◎",
     "bookSourceType": 0,
     "bookSourceUrl": "https://moetu.club/",
@@ -713,7 +408,7 @@
     "header": "{  'User-Agent': \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36\"}",
     "lastUpdateTime": 1798029480650,
     "loginUrl": "https://moetu.club#signup",
-    "respondTime": 180409,
+    "respondTime": 180633,
     "ruleBookInfo": {
       "author": "",
       "name": "h1@text"
@@ -743,8 +438,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: length=0; index=-1\n\n[自动检测] 含JS规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: length=0; index=-1\n\n[自动检测] 含JS规则，交由App解析 |",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "🎉 元小说",
     "bookSourceType": 0,
     "bookSourceUrl": "https://metanovel.org",
@@ -756,7 +451,7 @@
     "exploreUrl": "首页::/\n周排行::/top/week\n月排行::/top/month",
     "header": "{\"User-Agent\": \"Mozilla/5.0 (Linux; Android 9) Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029491920,
-    "respondTime": 182326,
+    "respondTime": 181660,
     "ruleBookInfo": {
       "author": "@get:{a}",
       "coverUrl": "@get:{c}",
@@ -792,8 +487,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: 内容不可空（Content cannot be null）\n\n[自动检测] 含JS规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: 内容不可空（Content cannot be null）\n\n[自动检测] 含JS规则，交由App解析 |",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "🎃知轩藏书🎃#2",
     "bookSourceType": 0,
     "bookSourceUrl": "https://119.29.186.48",
@@ -803,7 +498,7 @@
     "enabledExplore": true,
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798029517040,
-    "respondTime": 180442,
+    "respondTime": 180986,
     "ruleBookInfo": {
       "downloadUrls": "{{$.data.raw_url}},{\"type\":\"@get:{type}\"}"
     },
@@ -814,7 +509,7 @@
     "ruleSearch": {
       "author": "$.name##作者：([^.]+)##$1###",
       "bookList": "$.data.content",
-      "bookUrl": "/api/fs/get,{\"method\":\"POST\",\"body\":'{\"path\":\"{{$.parent}}/{{$.name}}\"}'}",
+      "bookUrl": "/api/fs/get,{\"method\":\"POST\",\"headers\":{\"Content-Type\":\"application/json\"},\"body\":\"{\\\"path\\\":\\\"{{$.parent}}/{{$.name}}\\\"}\"}",
       "checkKeyWord": "1号档案",
       "coverUrl": "##",
       "kind": "@js:\njava.put(\"type\",String(java.getString('$.name')).match(/\\.([^.]+)$/)[1])",
@@ -826,12 +521,12 @@
       "chapterName": "$.provider",
       "chapterUrl": "$..raw_url"
     },
-    "searchUrl": "/api/fs/search,{\n\t\"method\":\"POST\",\n\t\"body\":'{\"parent\":\"/ms/zxcs\",\"keywords\":\"{{key}}\",\"scope\":0,\"page\":{{page}},\"per_page\":100}'\n}",
+    "searchUrl": "/api/fs/search,{\"method\":\"POST\",\"headers\":{\"Content-Type\":\"application/json\"},\"body\":\"{\\\"parent\\\":\\\"/\\\",\\\"keywords\\\":\\\"{{key}}\\\",\\\"scope\\\":0,\\\"page\\\":{{page}},\\\"per_page\\\":100}\"}",
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: length=0; index=-1\n\n[自动检测] 搜索/发现触发CF盾 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: length=0; index=-1\n\n[自动检测] 搜索/发现触发CF盾 |",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "🎉 方宗小说",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.fangzongxs.com",
@@ -839,9 +534,9 @@
     "enabled": true,
     "enabledCookieJar": true,
     "enabledExplore": true,
-    "header": "{\"User-Agents\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.5938.92 Safari/537.36\", \"Referer\": \"{{baseUrl}}\"}",
+    "header": "{\"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.5938.92 Safari/537.36\", \"Referer\": \"{{baseUrl}}\"}",
     "lastUpdateTime": 1798029566761,
-    "respondTime": 181773,
+    "respondTime": 181830,
     "ruleBookInfo": {
       "kind": "body > div.container > div > div.col-sm-8.gbox > div.detail-box.row > div.info.col-8 > ul > li:nth-child(3)@textNodes"
     },
@@ -871,8 +566,8 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "// Error: Read timed out\n\n[自动检测] 含JS加密规则，交由App解析 | ",
-    "bookSourceGroup": "网页能打开（非VPN）",
+    "bookSourceComment": "// Error: failed to connect to search.lemonyd.com/47.118.21.251 (port 443) from /10.241.20.52 (port 60398) after 15000ms\n\n[自动检测] 含JS加密规则，交由App解析 |",
+    "bookSourceGroup": "1,网站失效",
     "bookSourceName": "柠檬🎈",
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.lemonyd.com",
@@ -884,7 +579,7 @@
     "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36\"}",
     "lastUpdateTime": 1798030134368,
     "loginUrl": "",
-    "respondTime": 195025,
+    "respondTime": 195156,
     "ruleBookInfo": {},
     "ruleContent": {
       "content": "$.data..content"
