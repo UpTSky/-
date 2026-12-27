@@ -1,0 +1,48 @@
+=== Legado AnalyzeRule 完整全链路实证报告 v11 | 目标: bookSource_v18_final.json ===
+
+[1] 程序员书吧 (type=0) => 结论: RULE_FAIL (RULE_FAIL)
+  > 测试关键词='我的'
+  > 1.搜索[DIRECT|OK]: HTTP=200, 字节=29005
+  >   匹配书籍数=20
+  >   首本: 书名='娘子，你不会真的给我下药了吧' | bookUrl=https://m.1qxs.com/xs_1/79539
+  > 2.详情[DIRECT]: HTTP=200, 字节=26718
+  >   ! 详情预警: 详情封面仍为 default 默认占位图
+  >   目录章节数=1
+  >   首章: '' -> 
+
+[2] 连城读书 (type=0) => 结论: RULE_FAIL (RULE_FAIL)
+  > 测试关键词='我的'
+  > 1.搜索[FAIL(PROXY_10808:HTTPError)|NET_ERR]: HTTP=0, 字节=0
+
+[3] 文学迷 (type=0) => 结论: NEED_WEBVIEW_CACHE (NEED_WEBVIEW_CACHE)
+  > 测试关键词='万族之劫'
+  > 1.搜索[FAIL(PROXY_10808:HTTPError)|NET_ERR]: HTTP=0, 字节=0
+  > 受 CF 盾或 webView 限制
+
+[4] 九漫文学(原好看漫画) (type=0) => 结论: RULE_FAIL (NEED_WEBVIEW_CACHE)
+  ! 阻断: [空集合污染] ruleSearch.bookUrl<js> 使用 String(result) 拼接链接但未过滤 '[]'
+  > 测试关键词='我的'
+  > 1.搜索[FAIL(PROXY_10808:UnicodeEncodeError)|NET_ERR]: HTTP=0, 字节=0
+  > 受 CF 盾或 webView 限制
+
+[5] 爱巴士(需登录) (type=0) => 结论: RULE_FAIL (NEED_WEBVIEW_CACHE)
+  ! 阻断: [空集合污染] ruleSearch.bookUrl<js> 使用 String(result) 拼接链接但未过滤 '[]'
+  > 测试关键词='我的'
+  > 1.搜索[FAIL(PROXY_10808:UnicodeEncodeError)|NET_ERR]: HTTP=0, 字节=0
+  > 受 CF 盾或 webView 限制
+
+[6] 🎉 元小说 (type=0) => 结论: NEED_WEBVIEW_CACHE (NEED_WEBVIEW_CACHE)
+  > 测试关键词='剑来'
+  > 1.搜索[DIRECT|CF_SHIELD]: HTTP=200, 字节=2974
+  > 受 CF 盾或 webView 限制
+
+[7] 知轩藏书#2(文件下载) (type=3) => 结论: RULE_FAIL (RULE_FAIL)
+  ! 阻断: [空集合污染] ruleSearch.bookUrl<js> 使用 String(result) 拼接链接但未过滤 '[]'
+  > 测试关键词='1号档案'
+  > 1.搜索[DIRECT|OK]: HTTP=200, 字节=700
+  >   匹配书籍数=0
+
+[8] 🎉 方宗小说 (type=0) => 结论: NEED_WEBVIEW_CACHE (NEED_WEBVIEW_CACHE)
+  > 测试关键词='我的'
+  > 1.搜索[FAIL(PROXY_10808:HTTPError)|NET_ERR]: HTTP=0, 字节=0
+  > 受 CF 盾或 webView 限制
